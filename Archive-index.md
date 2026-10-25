@@ -1,0 +1,41 @@
+> This page mirrors [`docs/archive/README.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/README.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+
+Everything in this folder is a **dated, frozen snapshot** per `CONTRIBUTING.md` §2's convention:
+each one is an accurate record of a specific review, audit, proposal, or spec *as of the date it
+was written*, and is never edited after the fact to match current reality (rare same-day
+correction addenda excepted -- see individual docs for those). Some now contain stale figures or
+superseded conclusions; that's expected, not a bug -- see `docs/IMPLEMENTATION_TRACKER.md` for
+what's actually still open right now, and `README.md`'s Documentation table for what each of
+these files covers.
+
+Nothing in this folder is historical trivia -- several are still the authoritative
+source for a decision or design that's still in effect. They're archived by *age and one-off
+nature*, not by relevance -- moved here in 2026-08-31's documentation pass so `docs/`'s top level
+only shows the living references and trackers you'd actually check first.
+
+## Index
+
+| Doc | Covers |
+|---|---|
+| [API_COST_OPTIMIZATION_REVIEW.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/API_COST_OPTIMIZATION_REVIEW.md) | Review of LLM token spend and API cost across the agent loop, prompt design, and provider integrations |
+| [AUTO_REPORTING_RECIPE.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/AUTO_REPORTING_RECIPE.md) | Recipe (zero new code): composing existing tools into a scheduled program-update workflow |
+| [CARTOGEN_AI_FEATURE_LIST.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/CARTOGEN_AI_FEATURE_LIST.md) | Feature list and shipped-vs-planned reality matrix, verified against code |
+| [CARTOGEN_AI_PRD.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/CARTOGEN_AI_PRD.md) | Product Requirements Document (v2), with implementation status annotated against code |
+| [CVA_MARKET_ACCESS_RECIPE.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/CVA_MARKET_ACCESS_RECIPE.md) | Recipe (zero new code): market-access distance analysis for cash/voucher assistance feasibility, and its honest limits |
+| [DESTRUCTIVE_TOOLS_AUDIT_2026-08-21.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/DESTRUCTIVE_TOOLS_AUDIT_2026-08-21.md) | Audit of which destructive tools have the preview/confirm safety gate and which don't |
+| [DOCK_WIDGET_SPLIT_PLAN_2026-08-21.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/DOCK_WIDGET_SPLIT_PLAN_2026-08-21.md) | What was extracted from `ui/dock_widget.py` vs. deliberately deferred, and why |
+| [DOCUMENTATION.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/DOCUMENTATION.md) | Earlier, superseded full-repo documentation pass |
+| [ENGINEERING_PRODUCT_UX_REVIEW_2026-08-20.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/ENGINEERING_PRODUCT_UX_REVIEW_2026-08-20.md) | Specialist product/software-engineering/UI-UX review with concrete recommendations |
+| [HUMANITARIAN_GIS_FEATURE_REVIEW.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/HUMANITARIAN_GIS_FEATURE_REVIEW.md) | Humanitarian field GIS analyst review of crisis-management/fund-allocation tool coverage |
+| [IMPLEMENTATION_TASK_LIST.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/IMPLEMENTATION_TASK_LIST.md) | PRD implementation task list, verified against code |
+| [JIAF_MULTISECTOR_COMPOSITE_SPEC.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/JIAF_MULTISECTOR_COMPOSITE_SPEC.md) | Spec (roadmap, not shipped): combining per-sector severity indices into one intersectoral estimate, grounded in JIAF 2.0's Mosaic Method |
+| [LICENSE_AUDIT.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/LICENSE_AUDIT.md) | License compliance audit of every dependency and external data source |
+| [PROJECT_EXECUTION_PLAN.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/PROJECT_EXECUTION_PLAN.md) | Phase 1 delivery control plan: product objective and execution sequencing |
+| [PROMPT_REFINEMENT_LAYER_SPEC.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/PROMPT_REFINEMENT_LAYER_SPEC.md) | Spec (roadmap, not shipped): interactive prompt-refinement step before agent processing |
+| [ROUTE_OPTIMIZATION_STRATEGY.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/ROUTE_OPTIMIZATION_STRATEGY.md) | Strategy (not yet applied): closing the accuracy gap in `logistics_tools.py`'s routing tools, plus a standalone OSMnx/NetworkX prototype |
+| [ROUTE_RISK_AND_NOGO_ZONES_SPEC.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/ROUTE_RISK_AND_NOGO_ZONES_SPEC.md) | Spec (roadmap, not shipped): time-windowed incident trends, route-vs-incident risk scoring, no-go zones as routing hard-excludes |
+| [SAM_IMAGERY_EXTRACTION_SPEC.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/SAM_IMAGERY_EXTRACTION_SPEC.md) | Spec for SAM-family imagery feature extraction — shipped 2026-08-17 |
+| [STATUS_REVIEW_2026-08-20.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/STATUS_REVIEW_2026-08-20.md) | Full-codebase status review: architecture, tool registry, security, docs, open items, next steps |
+| [TRANSPARENCY_CARDS.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/TRANSPARENCY_CARDS.md) | Procurement/compliance-reviewer summary of how higher-risk actions actually behave, cross-referenced to `SECURITY.md` |
+| [UX_DOCUMENTATION_AUDIT_2026-08-31.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/UX_DOCUMENTATION_AUDIT_2026-08-31.md) | UX and documentation audit of the shipped plugin as it actually behaves and reads |
+| [WEB_MAPPING_ARCHITECTURE.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/archive/WEB_MAPPING_ARCHITECTURE.md) | Ground-up implementation notes for the proposed web mapping architecture |
