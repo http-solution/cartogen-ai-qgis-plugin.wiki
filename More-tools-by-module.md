@@ -1663,6 +1663,7 @@ Split an area of interest into a grid of square mapping tasks for remote or crow
 | `cell_size_m` | number | no | Task width in metres (minimum 100). Default 2000. |
 | `priority_points_layer` | string | no | Optional point (or other vector) layer; the priority value is the number of its features in each cell. |
 | `population_raster_layer` | string | no | Optional population raster; the priority value is the sum of its cells in each task. Ignored if priority_points_layer is given. |
+| `aoi_where` | string | no | Optional QGIS expression (e.g. "ADM1_EN" = 'Aden') limiting the area to matching features of aoi_layer. Use this instead of filtering the source layer, which would hide features from the whole project. |
 | `output_layer_name` | string | no | Name of the new task layer. Default 'mapping_tasks'. |
 | `export_geojson_path` | string | no | Optional file path for the GeoJSON export. Use 'auto' to write into the system temp folder. |
 

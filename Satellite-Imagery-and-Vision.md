@@ -21,7 +21,7 @@ Capture current map canvas view and return visual inspection context.
 
 ### `search_stac_satellite_imagery` _(network-only)_
 
-Search STAC API (Earth Search / Sentinel-2) for satellite scenes by bounding box and date range.
+Search STAC API (Earth Search / Sentinel-2) for satellite scenes by bounding box and date range. Pass max_cloud_cover (percent) when the user names a cloud limit: the filter is applied by the service, so every scene returned meets it. The reply lists only scenes the service returned (newest first); never add scenes from memory.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -29,3 +29,4 @@ Search STAC API (Earth Search / Sentinel-2) for satellite scenes by bounding box
 | `start_date` | string | yes |  |
 | `end_date` | string | yes |  |
 | `limit` | integer | no |  |
+| `max_cloud_cover` | number | no | Only scenes with eo:cloud_cover below this percent (0-100). |
