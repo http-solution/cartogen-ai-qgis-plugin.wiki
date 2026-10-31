@@ -13,7 +13,7 @@ python -m pip install mypy types-requests && mypy
 python plugin_upload.py                                 # builds the release zip
 ```
 
-The suite is **5,491 test functions in 446 files**. Tests that need QGIS or optional libraries are skipped in the offline run; the QGIS ones run in CI.
+The suite is **5,494 test functions in 447 files**. Tests that need QGIS or optional libraries are skipped in the offline run; the QGIS ones run in CI.
 
 ## What CI runs
 
