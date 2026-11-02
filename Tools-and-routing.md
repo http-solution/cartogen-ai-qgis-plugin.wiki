@@ -1,6 +1,6 @@
 > This page comes from [`site/content/architecture/tools.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/tools.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
-A **tool** is a Python function the model may call by name with JSON arguments. There are **297** of them. Their arguments are documented in the generated [Tool reference](Tool-reference).
+A **tool** is a Python function the model may call by name with JSON arguments. There are **298** of them. Their arguments are documented in the generated [Tool reference](Tool-reference).
 
 ## Registration
 
@@ -27,7 +27,7 @@ Underscore-prefixed modules are shared helpers, not tools: `_background_processi
 
 ## Choosing which tools the model sees
 
-Offering all 297 schemas every round would cost tokens and confuse the model, so each turn offers about **40**.
+Offering all 298 schemas every round would cost tokens and confuse the model, so each turn offers about **40**.
 
 1. `capabilities.py` maps phrases in the request to **capabilities** (OpenStreetMap data, HDX boundaries, buffer, clip, reproject, slope, contours…), each listing the dedicated tools in best-first order. A capability with no dedicated tool names the constrained Processing tool and the script fallback instead. A test checks that every tool named in the table exists in the registry.
 2. `services/tool_router.py` ranks the rest by keyword and alias match and carries over tools used in the previous two turns.

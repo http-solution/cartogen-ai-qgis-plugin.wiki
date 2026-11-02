@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **297 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **298 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 144 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 145 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (297)
+## All tools, A to Z (298)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -133,6 +133,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`export_stored_data`](More-tools-by-module#export_stored_data) | data export tools | Exports everything Cartogen AI has stored for this project and this machine -- project memory notes, global memory notes/preferences, and chat history (if chat history saving is enabled in Settings) - |
 | [`export_temporal_animation_frames`](Export-and-Reporting#export_temporal_animation_frames) | Export & Reporting | Render one PNG frame per time step from a layer with start/end period fields already in the project -- e.g. |
 | [`export_to_csv`](Export-and-Reporting#export_to_csv) | Export & Reporting | Export layer attribute table to CSV file. |
+| [`export_workflow_file`](More-tools-by-module#export_workflow_file) | workflow file tools | Save the steps that made one or more result layers as a shareable workflow file (.cgworkflow.json) that a colleague can open, read and run on their own layers. |
 | [`extract_features_from_imagery`](AI-Imagery-Feature-Extraction#extract_features_from_imagery-two-phase) | AI Imagery Feature Extraction | Extract object boundary polygons from a loaded raster using a class-agnostic segmentation model (FastSAM) -- for a specific image the user actually has (a fresh drone/satellite photo, a scanned map),  _(two-phase)_ |
 | [`extract_pdf_tables`](Reporting-and-Document-Analysis#extract_pdf_tables-network-only) | Reporting & Document Analysis | Extract structured tables from a PDF file -- e.g. _(network-only)_ |
 | [`extract_word_tables`](Reporting-and-Document-Analysis#extract_word_tables-network-only) | Reporting & Document Analysis | Extract structured tables from a Word (.docx) document as rows of column values, instead of flattened text. _(network-only)_ |
