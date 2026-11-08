@@ -1,1 +1,1 @@
-Cartogen AI 1.18.5 · generated from the [repository](https://github.com/http-solution/cartogen-ai-qgis-plugin) at commit `58d69b4b80` on 2026-11-07 · this wiki is rebuilt on every merge to `main`; edits made in the browser are overwritten, so correct the source files instead.
+Cartogen AI 1.18.5 · generated from the [repository](https://github.com/http-solution/cartogen-ai-qgis-plugin) at commit `21766a5c5d` on 2026-11-08 · this wiki is rebuilt on every merge to `main`; edits made in the browser are overwritten, so correct the source files instead.
