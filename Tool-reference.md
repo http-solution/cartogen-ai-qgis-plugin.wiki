@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **308 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **309 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 155 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 156 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (308)
+## All tools, A to Z (309)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -100,6 +100,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`compute_jiaf_preliminary`](More-tools-by-module#compute_jiaf_preliminary) | jiaf engine | Compute the PRELIMINARY JIAF 2 figures from sector inputs (support for the JIAF 2 process; NOT the JIAF method, not endorsed by OCHA or the IASC; never call the result JIAF-compliant or official). |
 | [`convert_to_singlepart`](Vector-and-Geoprocessing#convert_to_singlepart) | Vector & Geoprocessing | Split multipart geometries (e.g. |
 | [`convex_hull`](Vector-and-Geoprocessing#convex_hull) | Vector & Geoprocessing | Generate the convex hull polygon(s) enclosing a layer's features -- the smallest convex polygon containing all of them. |
+| [`copy_features_between_layers`](More-tools-by-module#copy_features_between_layers) | copy features tool | Copy features from one vector layer into another existing layer of the SAME geometry type (point, line or polygon; a mismatch is refused): the selected features (default when some are selected), those |
 | [`create_bookmark`](More-tools-by-module#create_bookmark) | map view tools | Save a spatial bookmark in the project: of a layer's extent (layer_name), of an explicit extent [xmin, ymin, xmax, ymax] in crs, or of the current map view when neither is given. |
 | [`create_empty_layer`](More-tools-by-module#create_empty_layer) | data source tools | Create a new EMPTY vector layer (or a table with no geometry) with the fields you choose, ready for digitising. |
 | [`create_layer_group`](More-tools-by-module#create_layer_group) | map view tools | Create a layer group in the layer tree (optionally inside another group) and optionally move layers into it. |

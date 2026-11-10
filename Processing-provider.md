@@ -14,4 +14,4 @@ Both live in `src/cartogen_ai/processing/provider.py`. The manifest declares `ha
 - **Plugin → Processing:** the two algorithms above expose the plugin's own analyses.
 - **Processing → plugin:** the agent can run a fixed list of existing Processing algorithms through `run_allowlisted_processing_algorithm`. Native algorithms that create new data run on a worker with Stop; Python-implemented ones stay on the main thread. See [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
-Only these two algorithms are registered. The other 308 tools are available through the chat, not the Toolbox.
+Only these two algorithms are registered. The other 309 tools are available through the chat, not the Toolbox.
