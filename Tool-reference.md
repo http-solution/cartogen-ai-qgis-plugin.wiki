@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **309 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **310 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 156 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 157 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (309)
+## All tools, A to Z (310)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -198,6 +198,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`hillshade`](Raster#hillshade) | Raster | Generate hillshade surface from DEM layer. |
 | [`histogram_equalization`](Raster#histogram_equalization) | Raster | Enhance raster image contrast using histogram equalization. |
 | [`hotspot_analysis`](Styling-and-Labeling#hotspot_analysis) | Styling & Labeling | Compute a kernel density estimation surface from a point layer -- a real statistical density raster (higher values = more points/higher intensity nearby), not just a visual-only renderer. |
+| [`identify_at_point`](More-tools-by-module#identify_at_point) | identify tool | Say what is at a coordinate, as the Identify tool does on the map but without a click: the attributes of the features of the vector layers under the point and the cell value of each band of the raster |
 | [`import_humanitarian_table`](More-tools-by-module#import_humanitarian_table) | table importers | Read a published humanitarian table from a CSV/Excel file the user supplies (typically downloaded from HDX) and validate it: kind 'ipc' (IPC area phase 1-5, population, phase 3+ population), 'inform'  |
 | [`import_jiaf_inputs`](More-tools-by-module#import_jiaf_inputs) | jiaf inputs | Read and validate the sector inputs for a JIAF 2 analysis (support for the JIAF 2 process; not the JIAF method, not endorsed by OCHA or the IASC, no joint PiN or severity is computed here). |
 | [`ingest_osm_features`](Humanitarian-Data-HDX-OSM-geoBoundaries#ingest_osm_features-two-phase) | Humanitarian Data (HDX / OSM / geoBoundaries) | Download OpenStreetMap vector features via Overpass API (e.g. _(two-phase)_ |

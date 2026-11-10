@@ -657,6 +657,21 @@ Style a layer's analysis-result field the way humanitarian maps expect, after ca
 | `field` | string | yes | The result field to style. |
 | `top_k` | integer | no | For look='rank': how many top-ranked units to emphasise. Defaults to 10. |
 
+## identify_tool
+
+### `identify_at_point`
+
+Say what is at a coordinate, as the Identify tool does on the map but without a click: the attributes of the features of the vector layers under the point and the cell value of each band of the raster layers. x and y are in `crs` (default: the project CRS). By default the visible layers are checked; `layers` names others. Give a `radius` (in the units of that CRS: metres for a projected CRS, degrees for a geographic one) to find points and lines near the coordinate: without it only features exactly under the point match. At most 50 features are returned in total and the reply says when more matched. Read-only.
+
+| Parameter | Type | Required | Description |
+|---|---|---|---|
+| `x` | number | yes | X (longitude or easting) in `crs`. |
+| `y` | number | yes | Y (latitude or northing) in `crs`. |
+| `crs` | string | no | The CRS of x and y, for example EPSG:4326 (default: the project CRS). |
+| `layers` | array[string] | no | Layer names to look at (default: all visible layers). |
+| `radius` | number | no | Search radius in the CRS's units (default 0: only what is exactly under the point). Vector layers only. |
+| `max_features` | integer | no | Fewest features wanted, 1 to 50 (default 50). 50 is the most that is ever returned. |
+
 ## impedance_tools
 
 ### `build_composite_impedance_field`
