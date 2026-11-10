@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **321 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **325 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 168 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 172 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (321)
+## All tools, A to Z (325)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -115,6 +115,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`create_shaded_relief`](Raster#create_shaded_relief) | Raster | Generate a publication-grade shaded relief composite from a DEM layer combining hypsometric elevation tinting with hillshade using Multiply blending (QPainter.CompositionMode_Multiply). |
 | [`create_virtual_layer`](More-tools-by-module#create_virtual_layer) | data layer tools | Create a virtual layer: a live SQL (SQLite/SpatiaLite) query over the layers in the project, for example SELECT a.name, count(b.id) AS n FROM districts a JOIN points b ON ST_Contains(a.geometry, b.geo |
 | [`create_zoning_map`](More-tools-by-module#create_zoning_map) | management zones tool | Divide a field or area into 2 to 8 zones of similar values (3 to 5 is usual for management zones) from one or more index rasters already in the project, for example NDVI, NDRE or any single-band raste |
+| [`define_custom_crs`](More-tools-by-module#define_custom_crs) | project settings tools | Check a custom coordinate system given as a PROJ string (+proj=tmerc +lat_0=0 ...) or a WKT, and optionally make it the project CRS. |
 | [`delaunay_triangulation`](Vector-and-Geoprocessing#delaunay_triangulation) | Vector & Geoprocessing | Generate a Delaunay triangulation from a point layer -- a mesh of non-overlapping triangles connecting the points, useful as a basis for terrain interpolation or network-like proximity analysis. |
 | [`delete_features`](More-tools-by-module#delete_features) | attribute edit tools | Delete features from a layer: those matching an expression, or the currently selected ones (only_selected). |
 | [`delete_field`](More-tools-by-module#delete_field) | attribute edit tools | Delete a field (column) and all its values from a layer. |
@@ -285,6 +286,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`select_by_expression`](More-tools-by-module#select_by_expression) | attribute edit tools | Select features of a layer with any QGIS expression (for example "population" > 1000 AND "type" = 'school'). |
 | [`select_by_location`](Vector-and-Geoprocessing#select_by_location) | Vector & Geoprocessing | Select features in target_layer based on their spatial relationship to reference_layer (e.g. |
 | [`set_attribute_value`](More-tools-by-module#set_attribute_value) | attribute edit tools | Set one field to a value on specific features: pick them by feature_id or by an expression. |
+| [`set_canvas_decoration`](More-tools-by-module#set_canvas_decoration) | project settings tools | Switch a map-canvas decoration on or off and place it: kind title, copyright, scale_bar, north_arrow or grid; placement bottom_left, top_left, top_right, bottom_right, top_center or bottom_center; tex |
 | [`set_conditional_formatting`](More-tools-by-module#set_conditional_formatting) | layer display tools | Colour the cells of a layer's attribute table by rules: each rule is a QGIS expression condition (@value is the cell's value, or use any field) and a background_color and/or text_color, for one field, |
 | [`set_dataset_status`](More-tools-by-module#set_dataset_status) | dataset status tools | Start QA-gate lifecycle tracking on a layer that isn't tracked yet, tagging it with a starting status (defaults to INGESTED). |
 | [`set_default_value`](More-tools-by-module#set_default_value) | field rules tools | Set or remove the default value of a field: a QGIS expression QGIS evaluates to fill the field of every NEW feature (for example now(), @user_account_name or a number). |
@@ -311,9 +313,11 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`set_map_view`](More-tools-by-module#set_map_view) | map view tools | Move the map canvas: set the scale (denominator, e.g. |
 | [`set_point_marker`](More-tools-by-module#set_point_marker) | symbology extra tools | Use an SVG picture or a single font character as the marker of a POINT layer. |
 | [`set_project_crs`](More-tools-by-module#set_project_crs) | map view tools | Set the project (map) CRS, for example EPSG:3857. |
+| [`set_project_measurement`](More-tools-by-module#set_project_measurement) | project settings tools | Set the project's ellipsoid (for example WGS84, EPSG:7030, or NONE for flat planimetric measurement), distance units and area units: what the measuring tools and the layout use. |
 | [`set_project_properties`](More-tools-by-module#set_project_properties) | map view tools | Set the project title and/or project variables (a {name: value} object usable as @name in expressions). |
 | [`set_project_terrain`](More-tools-by-module#set_project_terrain) | elevation tools | Set the project's terrain used by elevation profiles and 3D views: source 'flat' (optional offset) or 'dem' (a raster layer, optional offset and scale). |
 | [`set_project_time_range`](More-tools-by-module#set_project_time_range) | project ops tools | Set the project's temporal range (the period the temporal controller covers). |
+| [`set_project_transform_context`](More-tools-by-module#set_project_transform_context) | project settings tools | Choose the datum transformation the PROJECT uses between two coordinate systems, or list the choices. |
 | [`set_raster_relief`](More-tools-by-module#set_raster_relief) | symbology extra tools | Draw a raster (for example a DEM) as a hillshade (style=hillshade; azimuth 0-360, altitude 0-90, z_factor) or as contour lines (style=contour; interval and optional index_interval, in the raster's uni |
 | [`set_raster_style`](More-tools-by-module#set_raster_style) | symbology tools | Change how a raster layer is displayed: mode='unique_values' gives one colour per distinct cell value (for land cover, classes, zones; refused above 256 distinct values), resampling (nearest keeps blo |
 | [`set_renderer`](More-tools-by-module#set_renderer) | renderer tool | Change HOW a layer is drawn with a special renderer: merged_features (touching lines or polygons drawn as one shape, keeping the current look), inverted_polygons (paint everything OUTSIDE the polygons |
