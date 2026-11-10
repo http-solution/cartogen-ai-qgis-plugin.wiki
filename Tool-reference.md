@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **318 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **321 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 165 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 168 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (318)
+## All tools, A to Z (321)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -74,6 +74,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`band_composite`](Raster#band_composite) | Raster | Create RGB band composite from single band rasters. |
 | [`buffer_analysis`](Vector-and-Geoprocessing#buffer_analysis) | Vector & Geoprocessing | Create a buffer polygon layer around features. |
 | [`build_composite_impedance_field`](More-tools-by-module#build_composite_impedance_field) | impedance tools | Builds a single blended per-segment speed field on a road network layer -- combining OSM highway-class baseline speed, OSM surface-condition penalty, an optional damage/passability field, and an optio |
+| [`build_pyramids`](More-tools-by-module#build_pyramids) | raster inspect tools | Build pyramids (overviews) for a raster layer so a big raster draws fast when zoomed out: smaller copies are written to a sidecar .ovr file NEXT TO the raster, which itself is never rewritten. |
 | [`calculate_allocation_envelope`](More-tools-by-module#calculate_allocation_envelope) | allocation tools | Split a budget the user gives across areas in proportion to need (optionally times population), with optional ceiling and floor per area, optional rounding, and areas below a need threshold left out. |
 | [`calculate_area`](Vector-and-Geoprocessing#calculate_area) | Vector & Geoprocessing | Calculate polygon area in square meters and write it into a new 'area_sqm' field on the layer. |
 | [`calculate_change_matrix`](More-tools-by-module#calculate_change_matrix) | raster change tool | From-to change matrix between two CLASS rasters (for example land cover in two years): how many cells, hectares and percent moved from each class to each other class, plus per-class persistence, loss, |
@@ -193,6 +194,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`get_layer_sensitivity`](More-tools-by-module#get_layer_sensitivity) | sensitivity tools | Reads a layer's current sensitivity/disclosure classification, if any was set via set_layer_sensitivity. |
 | [`get_layers`](Vector-and-Geoprocessing#get_layers) | Vector & Geoprocessing | Get all layers in current QGIS project with name, type, ID, CRS, feature count, and field names in one call -- covers most basic inspection needs (a vector layer's field names, a rough size check via  |
 | [`get_provenance_record`](More-tools-by-module#get_provenance_record) | provenance tools | Read a layer's machine-readable provenance record without writing anything to disk: the QGIS version, its full tool-execution lineage (what tool chain produced/modified it, see get_layer_lineage-track |
+| [`get_raster_value`](More-tools-by-module#get_raster_value) | raster inspect tools | Read the value of a raster layer at a coordinate: every band (or only `band`) and the column and row of the cell it falls in. |
 | [`get_tool_operation_type`](More-tools-by-module#get_tool_operation_type) | tool operations tools | Look up which operation-type category (READ, CREATE, MODIFY, DELETE, or PUBLISH) a registered Cartogen AI tool falls into -- e.g. |
 | [`get_turn_transaction_log`](More-tools-by-module#get_turn_transaction_log) | transaction tools | List every tool call made so far during THIS turn (this one user request), each tagged with its operation type and, when it added a new layer, whether it can be undone with undo_last_operation. |
 | [`go_to_bookmark`](More-tools-by-module#go_to_bookmark) | map view tools | Zoom the map to a saved spatial bookmark by name. |
@@ -242,6 +244,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`parse_dms_location`](More-tools-by-module#parse_dms_location) | engineering tools | Convert a user-supplied latitude/longitude in degrees-minutes-seconds (DMS) to an exact WGS84 decimal-degree outlet coordinate. |
 | [`population_access_gap`](Humanitarian-Logistics#population_access_gap) | Humanitarian Logistics | Compute how many people, and what percentage of a population base, are BEYOND a given travel distance/time from the nearest facility -- e.g. |
 | [`print_map`](Export-and-Reporting#print_map) | Export & Reporting | Export current QGIS map canvas view to a PDF document or PNG/JPG image. |
+| [`raster_attribute_table`](More-tools-by-module#raster_attribute_table) | raster inspect tools | Read the attribute table of a classified raster (value, class name, colour, pixel count and so on), the table QGIS shows under Layer Properties > Attribute Table. |
 | [`raster_calculator`](More-tools-by-module#raster_calculator) | raster calculator tool | Raster calculator (map algebra): computes a new raster from one or more raster layers in the project with an expression, using QGIS's own raster calculator. |
 | [`raster_clip`](Raster#raster_clip) | Raster | Clip raster layer by vector mask layer. |
 | [`raster_time_series_stats`](More-tools-by-module#raster_time_series_stats) | raster series tool | Per-pixel statistics over a time series of rasters already in the project: 'mean' (average of the valid values), 'trend' (straight-line slope in value units per YEAR, for example NDVI change per year; |
