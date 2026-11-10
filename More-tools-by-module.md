@@ -1606,6 +1606,18 @@ Per-pixel statistics over a time series of rasters already in the project: 'mean
 | `align_to_first` | boolean | no | If the rasters are not on one pixel grid, warp the others onto the first raster's grid (its CRS, extent and cell size) instead of refusing. The result says which raster was the reference and the resampling used. Default false: refuse. |
 | `resampling` | string | no | With align_to_first: 'bilinear' (default, for continuous values such as reflectance), 'nearest' (for classes or counts) or 'cubic'. |
 
+## renderer_tool
+
+### `set_renderer`
+
+Change HOW a layer is drawn with a special renderer: merged_features (touching lines or polygons drawn as one shape, keeping the current look), inverted_polygons (paint everything OUTSIDE the polygons, keeping the current look), embedded (use the symbol stored in each feature, as in DXF or KML data), no_symbols (draw nothing, so only labels or the selection show), 2_5d (pseudo-3D polygons; options roof_color, wall_color, shadow) or single_symbol (back to one plain symbol). The data is never touched, and the previous style is saved in the layer's style manager as 'before <kind>' so it can be restored from the layer's Styles menu. The new renderer type is read back in the reply. Stored with the project.
+
+| Parameter | Type | Required | Description |
+|---|---|---|---|
+| `layer_name` | string | yes | The vector layer. |
+| `kind` | string | yes | merged_features, inverted_polygons, embedded, no_symbols, 2_5d or single_symbol. |
+| `options` | object | no | 2_5d only: roof_color, wall_color (a name or #rrggbb), shadow (true / false). |
+
 ## representation_tools
 
 ### `analyze_layer_for_visualization`
