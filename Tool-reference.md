@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **303 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **304 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 150 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 151 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (303)
+## All tools, A to Z (304)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -120,6 +120,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`difference_layers`](Vector-and-Geoprocessing#difference_layers) | Vector & Geoprocessing | Subtract one vector layer from another (A minus B) -- e.g. |
 | [`dissolve_layer`](Vector-and-Geoprocessing#dissolve_layer) | Vector & Geoprocessing | Dissolve vector features optionally grouped by field. |
 | [`edit_layout_item`](More-tools-by-module#edit_layout_item) | layout item tools | Change or remove one item of a print layout by its id (list_layout_items shows the ids): move it (x_mm, y_mm), resize it (width_mm, height_mm), rotate it (rotation in degrees), switch its frame on or  |
+| [`edit_parts_and_rings`](More-tools-by-module#edit_parts_and_rings) | parts edit tool | Add or delete a part, or cut, fill or delete a hole (ring), in one feature of a line or polygon layer. |
 | [`edit_vertices`](More-tools-by-module#edit_vertices) | vertex edit tool | Add, move or delete one vertex of one feature of a line or polygon layer: action 'delete' removes a vertex, 'move' moves it to x, y, 'add' puts a new vertex on the segment nearest x, y (the shape does |
 | [`elevation_profile`](Raster#elevation_profile) | Raster | Sample a DEM raster along a line to produce a distance/elevation profile -- e.g. |
 | [`estimate_population_exposure`](Raster#estimate_population_exposure) | Raster | Sum population within each polygon of a vector layer, using an already-loaded population raster (e.g. |
