@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **314 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **317 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,14 +24,15 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 161 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 164 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (314)
+## All tools, A to Z (317)
 
 | Tool | Category | What it does |
 |---|---|---|
 | [`add_3d_tiles_layer`](More-tools-by-module#add_3d_tiles_layer) | new layer tools | Add a 3D Tiles tileset (a tileset.json, local or https) as a tiled scene layer. |
 | [`add_basemap`](More-tools-by-module#add_basemap) | data source tools | Add a background map to the QGIS project from a fixed list: openstreetmap, opentopomap, satellite (Esri imagery), esri streets, carto light, carto dark. |
+| [`add_feature_action`](More-tools-by-module#add_feature_action) | layer display tools | Add an action to a layer's feature action menu that OPENS A WEB ADDRESS built from the feature's values (action_type open_url, url starting with http:// or https://, with [% expression %] fields, for  |
 | [`add_feature_from_wkt`](More-tools-by-module#add_feature_from_wkt) | attribute edit tools | Add one feature to an existing layer from WKT geometry (POINT, LINESTRING, POLYGON ...). |
 | [`add_field`](More-tools-by-module#add_field) | attribute edit tools | Add an empty field to a layer. |
 | [`add_incident_point`](Humanitarian-Data-HDX-OSM-geoBoundaries#add_incident_point) | Humanitarian Data (HDX / OSM / geoBoundaries) | Plot a single real-world incident/event as a labeled point on the map, using consistent professional styling (red marker, white-background/red-text label). |
@@ -281,6 +282,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`select_by_expression`](More-tools-by-module#select_by_expression) | attribute edit tools | Select features of a layer with any QGIS expression (for example "population" > 1000 AND "type" = 'school'). |
 | [`select_by_location`](Vector-and-Geoprocessing#select_by_location) | Vector & Geoprocessing | Select features in target_layer based on their spatial relationship to reference_layer (e.g. |
 | [`set_attribute_value`](More-tools-by-module#set_attribute_value) | attribute edit tools | Set one field to a value on specific features: pick them by feature_id or by an expression. |
+| [`set_conditional_formatting`](More-tools-by-module#set_conditional_formatting) | layer display tools | Colour the cells of a layer's attribute table by rules: each rule is a QGIS expression condition (@value is the cell's value, or use any field) and a background_color and/or text_color, for one field, |
 | [`set_dataset_status`](More-tools-by-module#set_dataset_status) | dataset status tools | Start QA-gate lifecycle tracking on a layer that isn't tracked yet, tagging it with a starting status (defaults to INGESTED). |
 | [`set_default_value`](More-tools-by-module#set_default_value) | field rules tools | Set or remove the default value of a field: a QGIS expression QGIS evaluates to fill the field of every NEW feature (for example now(), @user_account_name or a number). |
 | [`set_field_constraint`](More-tools-by-module#set_field_constraint) | field rules tools | Set or remove the rules QGIS enforces on a field: not_null, unique and/or an expression (with a description shown when it fails), hard (blocks the value) or soft (warns). |
@@ -302,6 +304,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`set_layout_guides_grid`](More-tools-by-module#set_layout_guides_grid) | layout extra tools | Set a print layout's alignment aids: guides (a list of {orientation: horizontal\|vertical, position_mm}; replaces the guides on the first page), clear_guides=true to remove them, grid_mm for the snappi |
 | [`set_layout_map`](More-tools-by-module#set_layout_map) | layout item tools | Set what a print layout's map shows: the scale (scale = the denominator, 250000 for 1:250,000), the extent (extent_layer = zoom to a layer, or bbox = [min_lon, min_lat, max_lon, max_lat] in degrees),  |
 | [`set_layout_page`](More-tools-by-module#set_layout_page) | layout item tools | Change a print layout's page: size (A0 to A5, Letter, Legal, Tabloid), orientation (landscape or portrait) and the number of pages (1 to 20; new pages copy the size). |
+| [`set_map_tip`](More-tools-by-module#set_map_tip) | layer display tools | Set the map tip of a layer: the HTML bubble shown when the pointer rests on a feature, written with [% expression %] fields, for example '<b>[% "name" %]</b><br>Population [% "pop" %]'. |
 | [`set_map_view`](More-tools-by-module#set_map_view) | map view tools | Move the map canvas: set the scale (denominator, e.g. |
 | [`set_point_marker`](More-tools-by-module#set_point_marker) | symbology extra tools | Use an SVG picture or a single font character as the marker of a POINT layer. |
 | [`set_project_crs`](More-tools-by-module#set_project_crs) | map view tools | Set the project (map) CRS, for example EPSG:3857. |
