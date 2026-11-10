@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **299 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **300 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 146 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 147 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (299)
+## All tools, A to Z (300)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -235,6 +235,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`print_map`](Export-and-Reporting#print_map) | Export & Reporting | Export current QGIS map canvas view to a PDF document or PNG/JPG image. |
 | [`raster_calculator`](More-tools-by-module#raster_calculator) | raster calculator tool | Raster calculator (map algebra): computes a new raster from one or more raster layers in the project with an expression, using QGIS's own raster calculator. |
 | [`raster_clip`](Raster#raster_clip) | Raster | Clip raster layer by vector mask layer. |
+| [`raster_time_series_stats`](More-tools-by-module#raster_time_series_stats) | raster series tool | Per-pixel statistics over a time series of rasters already in the project: 'mean' (average of the valid values), 'trend' (straight-line slope in value units per YEAR, for example NDVI change per year; |
 | [`recommend_map_representation`](More-tools-by-module#recommend_map_representation) | representation tools | Evaluate candidate map representations for a layer based on spatial density, geometry, and analytical question (e.g. |
 | [`recommend_visualization_method`](More-tools-by-module#recommend_visualization_method) | cartographic advisory tools | Recommends which styling tool fits a layer/field's actual data semantics -- geometry type, field type, cardinality, and distribution -- before you style it, instead of guessing the renderer or default |
 | [`record_jiaf_decisions`](More-tools-by-module#record_jiaf_decisions) | jiaf review | Record the multi-partner group's JIAF 2 decisions for flagged units (support for the JIAF 2 process; not endorsed by OCHA or the IASC; this tool decides nothing, it only records what the group decided |
