@@ -28,7 +28,7 @@ Kept current as the code changes.
 | [docs/ index](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/README.md) | Living references and trackers for the Cartogen AI QGIS plugin, grouped the same way as the main README's Documentation table — the two are kept in sy… |
 | [Cartogen AI — Interactive Release Live-Test Scenarios](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/RELEASE_LIVE_TEST_SCENARIOS.md) | This runbook expands Part 2 of RELEASESMOKETEST.md into an end-user test covering all 16 functional categories. Run it from the installed candidate ZI… |
 | [Cartogen AI — Release Smoke Test Checklist](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/RELEASE_SMOKE_TEST.md) | Use RELEASELIVETESTSCENARIOS.md for the complete operator procedure. It expands the 16 categories below into three end-user scenarios with candidate-Z… |
-| [Tool Reference](Tool-reference) | Auto-generated from the live tool registry (300 tools) by docs/generatetoolsreference.py -- do not hand-edit, regenerate instead so this can never dri… |
+| [Tool Reference](Tool-reference) | Auto-generated from the live tool registry (301 tools) by docs/generatetoolsreference.py -- do not hand-edit, regenerate instead so this can never dri… |
 | [User Guide](User-guide) | Open Cartogen AI from the toolbar icon or the Plugins menu. It's a dock panel (drag it to float, or dock it left/right) — one continuous scroll, not s… |
 
 ## Reports, plans, sheets and audits
