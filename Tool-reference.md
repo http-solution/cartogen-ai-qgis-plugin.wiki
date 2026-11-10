@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **304 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **308 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 151 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 155 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (304)
+## All tools, A to Z (308)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -228,6 +228,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`mosaic_rasters`](Raster#mosaic_rasters) | Raster | Merge/mosaic multiple raster layers together. |
 | [`move_layers_to_group`](More-tools-by-module#move_layers_to_group) | map view tools | Move existing layers into an existing layer group. |
 | [`obfuscate_sensitive_points`](Vector-and-Geoprocessing#obfuscate_sensitive_points) | Vector & Geoprocessing | Displace or aggregate sensitive point locations (e.g. |
+| [`offset_curve`](More-tools-by-module#offset_curve) | line edit tools | Make a parallel copy of every line of a line layer at `distance` (layer units; positive to the left of the line's direction, negative to the right) as a NEW layer; the input is not changed. |
 | [`open_attribute_table`](Vector-and-Geoprocessing#open_attribute_table) | Vector & Geoprocessing | Open attribute table GUI for layer. |
 | [`openai_grounded_search`](System-Search-and-Scripting#openai_grounded_search-two-phase) | System, Search & Scripting | Search the live web using OpenAI's dedicated web-search model for real-time, source-cited facts. _(two-phase)_ |
 | [`optimal_hub_siting`](Humanitarian-Logistics#optimal_hub_siting) | Humanitarian Logistics | Rank candidate hub/warehouse/facility locations by how well they serve a set of demand points (e.g. |
@@ -252,6 +253,8 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`rename_layer_group`](More-tools-by-module#rename_layer_group) | project ops tools | Rename a layer group in the layer tree. |
 | [`repair_layer_source`](More-tools-by-module#repair_layer_source) | data source tools | Point a broken layer at its data again. |
 | [`reproject_layer`](Vector-and-Geoprocessing#reproject_layer) | Vector & Geoprocessing | Reproject layer to target CRS code (e.g. |
+| [`reshape_geometry`](More-tools-by-module#reshape_geometry) | line edit tools | Reshape one feature of a line or polygon layer with a line drawn across it: line_wkt (a LINESTRING in the layer's CRS) cuts a new edge where it enters and leaves the feature, as QGIS's Reshape tool do |
+| [`reverse_line`](More-tools-by-module#reverse_line) | line edit tools | Reverse the direction of the lines of a line layer (the first vertex becomes the last): all features, or only feature_ids. |
 | [`run_allowlisted_processing_algorithm`](More-tools-by-module#run_allowlisted_processing_algorithm) | processing allowlist tools | Runs one QGIS Processing algorithm from a fixed, pre-approved list -- prefer this over execute_pyqgis_script when the task is achievable via a single Processing algorithm that isn't already covered by |
 | [`run_monitoring_workflow`](Monitoring-and-Scheduling#run_monitoring_workflow) | Monitoring & Scheduling | Re-run a saved sequence of analysis tools (a 'monitoring workflow', see save_workflow_preset) in one shot and diff each step's per-unit results against the last time this preset was run -- e.g. |
 | [`run_query`](Vector-and-Geoprocessing#run_query) | Vector & Geoprocessing | Filter layer features using a QGIS expression. |
@@ -317,6 +320,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`toggle_visibility`](Vector-and-Geoprocessing#toggle_visibility) | Vector & Geoprocessing | Show or hide a layer in layer tree. |
 | [`transform_features`](More-tools-by-module#transform_features) | edit ops tools | Move, rotate and/or scale features of a layer: those matching an expression, or the selected ones (only_selected). |
 | [`travel_time_matrix`](Humanitarian-Logistics#travel_time_matrix) | Humanitarian Logistics | Calculate road-network distance or travel time from each origin point to each destination point -- e.g. |
+| [`trim_extend_lines`](More-tools-by-module#trim_extend_lines) | line edit tools | Close small gaps and overshoots between lines of a line layer: the two ends of every line move onto the nearest point of ANOTHER line when that point is within `tolerance` (layer units): a line that s |
 | [`undo_last_operation`](More-tools-by-module#undo_last_operation) | transaction tools | Reverse the most recent undoable tool call: one made this turn, or if there is none, the latest one from the last few earlier messages (the user just says 'undo that'; see get_turn_transaction_log to  |
 | [`undo_manual_edit`](More-tools-by-module#undo_manual_edit) | edit ops tools | Undo the last edit step on a layer that is in edit mode (the layer's own undo history, including edits made by hand). |
 | [`union_layers`](Vector-and-Geoprocessing#union_layers) | Vector & Geoprocessing | Geometric union of two vector layers. |
