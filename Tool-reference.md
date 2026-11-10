@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **310 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **314 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 157 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 161 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (310)
+## All tools, A to Z (314)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -45,6 +45,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`add_postgis_layer`](More-tools-by-module#add_postgis_layer) | data layer tools | Add a PostGIS table or view to the project as a layer, using a database connection already saved in QGIS (Browser panel > PostgreSQL). |
 | [`add_text_annotation`](More-tools-by-module#add_text_annotation) | project ops tools | Put a text note on the map at x, y (in crs, default EPSG:4326). |
 | [`add_vector_tile_layer`](More-tools-by-module#add_vector_tile_layer) | new layer tools | Add a vector tile layer: an https XYZ service URL containing {z}/{x}/{y}, or a local .mbtiles / .vtpk file. |
+| [`add_virtual_field`](More-tools-by-module#add_virtual_field) | field rules tools | Add a virtual (calculated) field to a layer: its value is computed from a QGIS expression every time the layer is read, and nothing is written into the data file, so it can never be out of date. |
 | [`add_web_layer`](More-tools-by-module#add_web_layer) | data source tools | Add a web map or feature service to the project. |
 | [`advance_dataset_status`](More-tools-by-module#advance_dataset_status) | dataset status tools | Move a layer's QA-gate lifecycle status forward one step (e.g. |
 | [`aggregate_data`](Reporting-and-Document-Analysis#aggregate_data-network-only) | Reporting & Document Analysis | Group rows of data by a field and compute sum/count/mean/min/max of another field per group -- e.g. _(network-only)_ |
@@ -250,6 +251,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`redo_manual_edit`](More-tools-by-module#redo_manual_edit) | edit ops tools | Redo the last undone edit step on a layer that is in edit mode. |
 | [`remove_annotations`](More-tools-by-module#remove_annotations) | project ops tools | Remove all text annotations from the map. |
 | [`remove_layer`](Vector-and-Geoprocessing#remove_layer) | Vector & Geoprocessing | Remove layer from QGIS project. |
+| [`remove_virtual_field`](More-tools-by-module#remove_virtual_field) | field rules tools | Remove a virtual field made with add_virtual_field. |
 | [`rename_field`](More-tools-by-module#rename_field) | attribute edit tools | Rename a field of a layer. |
 | [`rename_layer`](Vector-and-Geoprocessing#rename_layer) | Vector & Geoprocessing | Rename layer in QGIS project. |
 | [`rename_layer_group`](More-tools-by-module#rename_layer_group) | project ops tools | Rename a layer group in the layer tree. |
@@ -280,6 +282,8 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`select_by_location`](Vector-and-Geoprocessing#select_by_location) | Vector & Geoprocessing | Select features in target_layer based on their spatial relationship to reference_layer (e.g. |
 | [`set_attribute_value`](More-tools-by-module#set_attribute_value) | attribute edit tools | Set one field to a value on specific features: pick them by feature_id or by an expression. |
 | [`set_dataset_status`](More-tools-by-module#set_dataset_status) | dataset status tools | Start QA-gate lifecycle tracking on a layer that isn't tracked yet, tagging it with a starting status (defaults to INGESTED). |
+| [`set_default_value`](More-tools-by-module#set_default_value) | field rules tools | Set or remove the default value of a field: a QGIS expression QGIS evaluates to fill the field of every NEW feature (for example now(), @user_account_name or a number). |
+| [`set_field_constraint`](More-tools-by-module#set_field_constraint) | field rules tools | Set or remove the rules QGIS enforces on a field: not_null, unique and/or an expression (with a description shown when it fails), hard (blocks the value) or soft (warns). |
 | [`set_group_options`](More-tools-by-module#set_group_options) | map view tools | Show or hide a whole layer group, collapse or expand it, and/or make its layers mutually exclusive (only one visible at a time). |
 | [`set_label_callout`](More-tools-by-module#set_label_callout) | symbology extra tools | Add or change callouts (lines from a label to its feature) and a text mask (a clear halo that hides what is behind the text) on a layer that already has simple labels (apply_labels). |
 | [`set_label_style`](More-tools-by-module#set_label_style) | symbology tools | Style the labels already on a vector layer (add them first with apply_labels): font colour and size, bold, italic, the halo around the text (on/off, colour, size), placement (around_point, over_point, |
