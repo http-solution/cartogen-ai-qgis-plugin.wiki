@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **328 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **329 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 175 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 176 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (328)
+## All tools, A to Z (329)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -226,6 +226,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`load_layer_style`](Styling-and-Labeling#load_layer_style) | Styling & Labeling | Loads a previously saved .qml style file (from save_layer_style, or exported manually via QGIS's own Layer Properties -> Symbology -> Style -> Save Style) onto a layer, replacing its current symbology |
 | [`load_layout_template`](More-tools-by-module#load_layout_template) | layout item tools | Create a new print layout from a template file (.qpt) made by save_layout_template or QGIS. |
 | [`load_project`](Project-Management#load_project) | Project Management | Open a different QGIS project file, replacing everything currently loaded. |
+| [`load_stac_assets`](More-tools-by-module#load_stac_assets-two-phase) | stac load tool | Download Sentinel-2 satellite band images (Earth Search, no key) for the user's AREA ONLY and add them to the project: only the part of each band image that covers the area is downloaded, so a few meg _(two-phase)_ |
 | [`load_tabular_data_as_layer`](Vector-and-Geoprocessing#load_tabular_data_as_layer) | Vector & Geoprocessing | Load the FULL contents of a CSV or Excel (.xlsx/.xls) file as a real QGIS layer -- not a preview or a summary. |
 | [`load_workflow_preset`](Database-and-Workflows#load_workflow_preset) | Database & Workflows | Load a saved workflow preset JSON by name. |
 | [`location_allocation`](Humanitarian-Logistics#location_allocation) | Humanitarian Logistics | Choose the best COMBINATION of num_facilities locations (out of a larger candidate list) to collectively minimize distance to all demand points -- e.g. |
