@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **333 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **334 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 180 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 181 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (333)
+## All tools, A to Z (334)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -81,6 +81,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`calculate_area`](Vector-and-Geoprocessing#calculate_area) | Vector & Geoprocessing | Calculate polygon area in square meters and write it into a new 'area_sqm' field on the layer. |
 | [`calculate_change_matrix`](More-tools-by-module#calculate_change_matrix) | raster change tool | From-to change matrix between two CLASS rasters (for example land cover in two years): how many cells, hectares and percent moved from each class to each other class, plus per-class persistence, loss, |
 | [`calculate_damage_exposure_severity`](Data-Analysis-and-Prediction#calculate_damage_exposure_severity) | Data Analysis & Prediction | Composite post-crisis damage-and-exposure assessment, in the same thin-composite pattern as calculate_population_in_need: combines calculate_raster_change_detection's before/after pixel diff with fetc |
+| [`calculate_health_rates`](More-tools-by-module#calculate_health_rates) | health rates tool | Compute disease or incident RATES for areas from a case count and a population: the crude rate per 100,000 (or per), its 95% interval, the RELATIVE RISK (area rate over the overall rate), the indirect |
 | [`calculate_length`](Vector-and-Geoprocessing#calculate_length) | Vector & Geoprocessing | Calculate line length in meters and write it into a new 'length_m' field on the layer. |
 | [`calculate_mcda_ranking`](More-tools-by-module#calculate_mcda_ranking) | mcda tools | Rank areas (or any features) on several weighted criteria and test how much the ranking depends on the weights. |
 | [`calculate_ndre`](Raster#calculate_ndre) | Raster | Calculate NDRE (Normalized Difference Red Edge index) from Red Edge and Near-Infrared raster bands -- a precision-agriculture vegetation index more sensitive than NDVI to chlorophyll/nitrogen status i |
