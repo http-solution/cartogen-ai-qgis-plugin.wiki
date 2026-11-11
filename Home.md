@@ -2,7 +2,7 @@
 
 Cartogen AI is a spatial AI agent that lives inside QGIS (4.2 and later, Qt 6). Describe a mapping or analysis task in plain language; it plans the steps, runs real operations against your open project, and shows every tool call, result and error instead of handing back a black box.
 
-**Version 1.18.5** · 329 tools the agent can call · 792 tasks in the humanitarian task register (36 sections) · providers offered: OpenRouter, Google Gemini, Ollama (local) · 6,599 automated test functions in 584 files · free and open source, GNU GPL v2.
+**Version 1.18.5** · 329 tools the agent can call · 792 tasks in the humanitarian task register (36 sections) · providers offered: OpenRouter, Google Gemini, Ollama (local) · 6,610 automated test functions in 585 files · free and open source, GNU GPL v2.
 
 > **Honest status.** The automated tests and the QGIS 4.2.2 live tests run on every change and pass, but only part of the plugin has been hand-tested by a person in desktop QGIS. Each release says plainly what was and was not verified; see [Status and open work](Status-and-open-work).
 
