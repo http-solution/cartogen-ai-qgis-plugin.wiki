@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **334 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **335 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 181 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 182 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (334)
+## All tools, A to Z (335)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -65,6 +65,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`apply_map_theme`](Project-Management#apply_map_theme) | Project Management | Restores a previously saved map theme (layer visibility and style), created with create_map_theme -- switches the project's current view between different named map product states. |
 | [`apply_network_barriers`](More-tools-by-module#apply_network_barriers) | barrier tools | Put blocked or degraded places into a road network for routing: destroyed bridges, checkpoints, flooded stretches or any other barrier layer (points, lines or polygons such as a flood extent). |
 | [`apply_point_cluster_style`](Styling-and-Labeling#apply_point_cluster_style) | Styling & Labeling | Applies a point cluster or point displacement renderer to a point layer so overlapping or densely clustered points are cleanly grouped on the map rather than drawing on top of each other. |
+| [`apply_public_health_look`](More-tools-by-module#apply_public_health_look) | public health look tool | Draw the public-health look on a layer. |
 | [`apply_raster_stretch`](Raster#apply_raster_stretch) | Raster | Apply a min/max contrast stretch or pseudocolor ramp to a single-band raster layer -- every raster-producing tool in this plugin (calculate_ndvi/calculate_ndwi/calculate_ndre, calculate_raster_change_ |
 | [`apply_recommended_representation`](More-tools-by-module#apply_recommended_representation) | representation tools | Apply a recommended representation candidate (e.g. |
 | [`apply_rule_based_style`](Styling-and-Labeling#apply_rule_based_style) | Styling & Labeling | Apply a rule-based renderer keyed to a controlled vocabulary of field values -- e.g. |

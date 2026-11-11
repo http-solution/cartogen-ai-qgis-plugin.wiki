@@ -1698,6 +1698,21 @@ Write a verified workflow report (Markdown) for one or more result layers, built
 | `assumptions` | array[string] | no | Optional assumptions or limits the analyst states (one sentence each); added to the report as given. |
 | `output_path` | string | no | Optional file path (.md). Omit for Desktop. |
 
+## public_health_look_tool
+
+### `apply_public_health_look`
+
+Draw the public-health look on a layer. look 'rate': a single-hue (blue) quantile map of a rate field (default field value_shown, from calculate_health_rates), with areas whose figure is suppressed for small numbers drawn as a grey hatch labelled 'Suppressed (n < 5)'; the legend title is 'Rate per 100,000; suppressed where n < 5'. look 'cluster': a black line with a narrower white line on top and no fill, never red, for the circles from detect_spatial_clusters. look 'lisa': the Local Moran classes (field lisa_class). look 'hotspot': the Getis-Ord hot and cold spot classes (field gi_class). No class is red or green. This only changes how the layer is drawn; it never changes data.
+
+| Parameter | Type | Required | Description |
+|---|---|---|---|
+| `layer_name` | string | yes |  |
+| `look` | string | yes | rate, cluster, lisa or hotspot. |
+| `field` | string | no | The field to draw. Defaults: value_shown for rate, lisa_class for lisa, gi_class for hotspot. Not used for cluster. |
+| `classes` | integer | no | For look 'rate': number of quantile classes, 2 to 5 (default 5). |
+| `per` | number | no | For look 'rate': the rate denominator named in the legend (default 100000). |
+| `min_cases` | integer | no | For look 'rate': the small-number threshold named in the legend (default 5); use the same value as calculate_health_rates. |
+
 ## qa_checklist_tools
 
 ### `generate_map_product_qa_checklist`
