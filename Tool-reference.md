@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **330 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **331 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 177 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 178 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (330)
+## All tools, A to Z (331)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -91,6 +91,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`calculate_rational_watershed_peak_flow`](More-tools-by-module#calculate_rational_watershed_peak_flow) | engineering tools | Calculate H, main-channel slope, Kirpich channel-flow Tc, and Rational Method peak discharge from explicit measured inputs. |
 | [`calculate_service_area`](Humanitarian-Logistics#calculate_service_area) | Humanitarian Logistics | Calculate the reachable road-network area around one or more facilities (warehouse, clinic, distribution point) within a given travel distance or time -- e.g. |
 | [`calculate_severity_index`](Data-Analysis-and-Prediction#calculate_severity_index) | Data Analysis & Prediction | Build a composite multi-indicator severity/needs index across admin units (a simple weighted min-max index in the style of INFORM/JIAF -- exploratory analysis only: it is NOT the JIAF method, so never |
+| [`calculate_spatial_autocorrelation`](More-tools-by-module#calculate_spatial_autocorrelation) | spatial stats tool | Test whether a numeric field is spatially clustered (similar values near each other), alternating (high next to low) or no different from a random arrangement: global Moran's I with a permutation p-va |
 | [`calculate_spectral_index`](More-tools-by-module#calculate_spectral_index) | spectral index tool | Calculate a spectral index raster from band layers: NDVI (vegetation greenness), NDWI and MNDWI (open water), NDRE (crop chlorophyll), NDMI (vegetation moisture), NBR (burn severity), SAVI (vegetation |
 | [`centroid`](Vector-and-Geoprocessing#centroid) | Vector & Geoprocessing | Generate centroid points for polygon layer. |
 | [`change_field_type`](More-tools-by-module#change_field_type) | edit ops tools | Change the data type of a field to string, integer, long or double, converting the values. |
