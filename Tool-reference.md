@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **325 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **326 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 172 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 173 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (325)
+## All tools, A to Z (326)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -266,6 +266,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`reverse_line`](More-tools-by-module#reverse_line) | line edit tools | Reverse the direction of the lines of a line layer (the first vertex becomes the last): all features, or only feature_ids. |
 | [`run_allowlisted_processing_algorithm`](More-tools-by-module#run_allowlisted_processing_algorithm) | processing allowlist tools | Runs one QGIS Processing algorithm from a fixed, pre-approved list -- prefer this over execute_pyqgis_script when the task is achievable via a single Processing algorithm that isn't already covered by |
 | [`run_monitoring_workflow`](Monitoring-and-Scheduling#run_monitoring_workflow) | Monitoring & Scheduling | Re-run a saved sequence of analysis tools (a 'monitoring workflow', see save_workflow_preset) in one shot and diff each step's per-unit results against the last time this preset was run -- e.g. |
+| [`run_processing_model`](More-tools-by-module#run_processing_model) | model tool | Run a model made in QGIS's graphical modeler (a .model3 file in the project folder, so save the project first). |
 | [`run_query`](Vector-and-Geoprocessing#run_query) | Vector & Geoprocessing | Filter layer features using a QGIS expression. |
 | [`run_steps`](More-tools-by-module#run_steps) | tool discovery | Run several tool calls in order in ONE step instead of one model turn each. |
 | [`save_layer_as`](More-tools-by-module#save_layer_as) | data source tools | Save a vector layer to a file in another CRS and/or with only some fields and/or only the selected features (the QGIS 'Save As' options). |
