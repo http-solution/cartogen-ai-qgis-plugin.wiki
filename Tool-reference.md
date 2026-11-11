@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **331 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **332 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 178 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 179 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (331)
+## All tools, A to Z (332)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -52,6 +52,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`aggregate_data`](Reporting-and-Document-Analysis#aggregate_data-network-only) | Reporting & Document Analysis | Group rows of data by a field and compute sum/count/mean/min/max of another field per group -- e.g. _(network-only)_ |
 | [`aggregate_survey_indicator`](More-tools-by-module#aggregate_survey_indicator) | survey tools | Summarise survey records into one figure per area (admin unit, camp, ...): the weighted share of respondents answering yes (kind='proportion') or the weighted mean of a numeric answer (kind='mean'), e |
 | [`analyze_critical_links`](More-tools-by-module#analyze_critical_links) | critical link tools | Screen a road network for bottlenecks: how much origin-to-destination demand has its shortest path through each road segment. |
+| [`analyze_hotspots_gi_star`](More-tools-by-module#analyze_hotspots_gi_star) | hotspot tool | Find statistically significant HOT SPOTS (clusters of high values) and COLD SPOTS (clusters of low values) of a numeric field with Getis-Ord Gi*: a z-score and p-value per feature, an optional false-d |
 | [`analyze_incident_trend`](Data-Analysis-and-Prediction#analyze_incident_trend) | Data Analysis & Prediction | Is incident density in each zone rising or falling over time -- e.g. |
 | [`analyze_layer_for_visualization`](More-tools-by-module#analyze_layer_for_visualization) | representation tools | Analyze a layer's geometry, feature count, spatial density, overlap ratio, and attribute semantics (rates vs raw counts, nominals, temporal) to inform cartographic representation decisions. |
 | [`apply_categorized_style`](Styling-and-Labeling#apply_categorized_style) | Styling & Labeling | Apply categorized style renderer based on field values. |

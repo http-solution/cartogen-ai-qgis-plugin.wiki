@@ -10,7 +10,7 @@ Cartogen AI is a **release-candidate series** for 1.16.0 (current build 1.18.5);
 
 | Checked by | State |
 |---|---|
-| **Offline test suite** (6,826 test functions) | Passing on every merged change, on Python 3.10 and 3.11 and Windows, plus `ruff` and `mypy`. |
+| **Offline test suite** (6,857 test functions) | Passing on every merged change, on Python 3.10 and 3.11 and Windows, plus `ruff` and `mypy`. |
 | **QGIS 4.2.2 live tests in CI** | Passing, including the widget, network, chunking, raster and PostGIS tests. |
 | **A person in desktop QGIS** | **Partial.** The last full hand run was rc22 (2026-10-09). The rc37 pack was run on 2026-10-13: of 23 rows, 17 passed, 2 were inconclusive, 2 were not recorded and 2 optional rows were skipped. Rows for rc23 to rc36 and most of the 179 older rows have **not** been hand-run. |
 
