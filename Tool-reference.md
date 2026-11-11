@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **327 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **328 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 174 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 175 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (327)
+## All tools, A to Z (328)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -264,6 +264,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`reproject_layer`](Vector-and-Geoprocessing#reproject_layer) | Vector & Geoprocessing | Reproject layer to target CRS code (e.g. |
 | [`reshape_geometry`](More-tools-by-module#reshape_geometry) | line edit tools | Reshape one feature of a line or polygon layer with a line drawn across it: line_wkt (a LINESTRING in the layer's CRS) cuts a new edge where it enters and leaves the feature, as QGIS's Reshape tool do |
 | [`reverse_line`](More-tools-by-module#reverse_line) | line edit tools | Reverse the direction of the lines of a line layer (the first vertex becomes the last): all features, or only feature_ids. |
+| [`run_algorithm_in_place`](More-tools-by-module#run_algorithm_in_place) | in place tool | Apply an approved Processing algorithm that supports editing in place (for example native:smoothgeometry, native:translategeometry, native:simplifygeometries) DIRECTLY to a vector layer instead of mak |
 | [`run_allowlisted_processing_algorithm`](More-tools-by-module#run_allowlisted_processing_algorithm) | processing allowlist tools | Runs one QGIS Processing algorithm from a fixed, pre-approved list -- prefer this over execute_pyqgis_script when the task is achievable via a single Processing algorithm that isn't already covered by |
 | [`run_monitoring_workflow`](Monitoring-and-Scheduling#run_monitoring_workflow) | Monitoring & Scheduling | Re-run a saved sequence of analysis tools (a 'monitoring workflow', see save_workflow_preset) in one shot and diff each step's per-unit results against the last time this preset was run -- e.g. |
 | [`run_processing_batch`](More-tools-by-module#run_processing_batch) | batch tool | Run ONE approved Processing algorithm over several layers (1 to 20), one run per layer, with the same settings for each, and put the results together in a new layer group. |
