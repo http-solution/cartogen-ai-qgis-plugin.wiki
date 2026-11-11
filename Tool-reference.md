@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **329 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **330 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 176 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 177 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (329)
+## All tools, A to Z (330)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -60,6 +60,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`apply_heatmap_style`](Styling-and-Labeling#apply_heatmap_style) | Styling & Labeling | Apply heatmap renderer to point layer with transparent zero-density baseline so basemaps remain visible. |
 | [`apply_humanitarian_look`](More-tools-by-module#apply_humanitarian_look) | humanitarian look tools | Style a layer's analysis-result field the way humanitarian maps expect, after calculate_severity_index, calculate_population_in_need, calculate_presence_gap, calculate_damage_exposure_severity, calcul |
 | [`apply_labels`](Vector-and-Geoprocessing#apply_labels) | Vector & Geoprocessing | Apply text labels to a vector layer, either from a single field (target_field) or a QGIS expression combining multiple fields/literals (expression) -- e.g. |
+| [`apply_land_cover_look`](More-tools-by-module#apply_land_cover_look) | land cover look tool | Colour a land-cover or change layer the way the standard does. |
 | [`apply_map_theme`](Project-Management#apply_map_theme) | Project Management | Restores a previously saved map theme (layer visibility and style), created with create_map_theme -- switches the project's current view between different named map product states. |
 | [`apply_network_barriers`](More-tools-by-module#apply_network_barriers) | barrier tools | Put blocked or degraded places into a road network for routing: destroyed bridges, checkpoints, flooded stretches or any other barrier layer (points, lines or polygons such as a flood extent). |
 | [`apply_point_cluster_style`](Styling-and-Labeling#apply_point_cluster_style) | Styling & Labeling | Applies a point cluster or point displacement renderer to a point layer so overlapping or densely clustered points are cleanly grouped on the map rather than drawing on top of each other. |

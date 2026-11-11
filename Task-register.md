@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The register is a catalogue of **844 humanitarian mapping tasks in 49 sections** (rapid mapping, health, WASH, logistics, protection, remote sensing, reporting and so on). Each task is a machine-readable **contract**. When you type a request, the plugin matches it against the register **on your machine**. No API call is made to match, and the register is never sent to the model: it is about 218 KB, so only the one matched task's contract is injected into the prompt.
+The register is a catalogue of **847 humanitarian mapping tasks in 49 sections** (rapid mapping, health, WASH, logistics, protection, remote sensing, reporting and so on). Each task is a machine-readable **contract**. When you type a request, the plugin matches it against the register **on your machine**. No API call is made to match, and the register is never sent to the model: it is about 218 KB, so only the one matched task's contract is injected into the prompt.
 
 ## What a task contains
 
@@ -93,8 +93,8 @@ The register tells the model what to aim for; it does not make the model's analy
 | 39 | Engineering: terrain, corridors and plans | 4 |
 | 40 | Urban planning: zoning, catchments and parcels | 4 |
 | 41 | Logistics: hubs, routes and delivery risk | 4 |
-| 42 | Agriculture: crop indices, seasons and zones | 4 |
-| 43 | Environment: land cover, change and suitability | 4 |
+| 42 | Agriculture: crop indices, seasons and zones | 5 |
+| 43 | Environment: land cover, change and suitability | 6 |
 | 44 | Public health: access, cases and indicators | 4 |
 | 45 | Disaster risk: hazards, exposure and triggers | 4 |
 | 46 | Utilities: network checks, faults and CAD | 4 |
@@ -103,4 +103,4 @@ The register tells the model what to aim for; it does not make the model's analy
 | 49 | Research: provenance, workflows and metadata | 4 |
 | 50 | Real estate: site comparison and context | 4 |
 
-Deliverable kinds across all 844 tasks: layer (338), analysis (299), layout (73), guidance (53), dataset (35), report (34), dashboard (12).
+Deliverable kinds across all 847 tasks: layer (339), analysis (299), layout (75), guidance (53), dataset (35), report (34), dashboard (12).
