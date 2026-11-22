@@ -42,6 +42,7 @@ Combines calculate_severity_index's classification with population-per-pixel dat
 | `invert_indicators` | array[string] | no | Indicator fields where a HIGHER raw value means a BETTER situation. |
 | `high_severity_classes` | array[integer] | no | Severity classes (1-5) counted toward the population_in_need total. Defaults to [4, 5]. |
 | `output_field` | string | no | Optional: write each unit's population figure back to the layer under this field name. |
+| `raster_unit` | string | no | 'people_per_cell' (default; counts per cell, e.g. WorldPop ppp) or 'people_per_km2' (a density raster: each cell is multiplied by its area before summing). Same meaning as in estimate_population_exposure; a raster whose name says density is refused under the default. |
 
 ### `calculate_presence_gap`
 
