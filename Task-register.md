@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The register is a catalogue of **863 humanitarian mapping tasks in 49 sections** (rapid mapping, health, WASH, logistics, protection, remote sensing, reporting and so on). Each task is a machine-readable **contract**. When you type a request, the plugin matches it against the register **on your machine**. No API call is made to match, and the register is never sent to the model: it is about 218 KB, so only the one matched task's contract is injected into the prompt.
+The register is a catalogue of **867 humanitarian mapping tasks in 49 sections** (rapid mapping, health, WASH, logistics, protection, remote sensing, reporting and so on). Each task is a machine-readable **contract**. When you type a request, the plugin matches it against the register **on your machine**. No API call is made to match, and the register is never sent to the model: it is about 218 KB, so only the one matched task's contract is injected into the prompt.
 
 ## What a task contains
 
@@ -90,7 +90,7 @@ The register tells the model what to aim for; it does not make the model's analy
 | 31 | Typical final outputs | 25 |
 | 36 | Engineering hydrology and drainage | 1 |
 | 38 | Humanitarian response: overview, access and needs | 6 |
-| 39 | Engineering: terrain, corridors and plans | 10 |
+| 39 | Engineering: terrain, corridors and plans | 14 |
 | 40 | Urban planning: zoning, catchments and parcels | 5 |
 | 41 | Logistics: hubs, routes and delivery risk | 4 |
 | 42 | Agriculture: crop indices, seasons and zones | 5 |
@@ -103,4 +103,4 @@ The register tells the model what to aim for; it does not make the model's analy
 | 49 | Research: provenance, workflows and metadata | 4 |
 | 50 | Real estate: site comparison and context | 5 |
 
-Deliverable kinds across all 863 tasks: layer (346), analysis (307), layout (76), guidance (53), dataset (35), report (34), dashboard (12).
+Deliverable kinds across all 867 tasks: layer (347), analysis (310), layout (76), guidance (53), dataset (35), report (34), dashboard (12).

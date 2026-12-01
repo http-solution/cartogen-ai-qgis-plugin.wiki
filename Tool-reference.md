@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **343 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **348 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 190 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 195 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (343)
+## All tools, A to Z (348)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -84,6 +84,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`calculate_change_matrix`](More-tools-by-module#calculate_change_matrix) | raster change tool | From-to change matrix between two CLASS rasters (for example land cover in two years): how many cells, hectares and percent moved from each class to each other class, plus per-class persistence, loss, |
 | [`calculate_cut_fill`](More-tools-by-module#calculate_cut_fill) | terrain flood tools | Calculate cut and fill volumes between two DEMs (a before and an after surface, for example existing ground and a design grade): per-cell difference = after minus before, FILL where after is higher, C |
 | [`calculate_damage_exposure_severity`](Data-Analysis-and-Prediction#calculate_damage_exposure_severity) | Data Analysis & Prediction | Composite post-crisis damage-and-exposure assessment, in the same thin-composite pattern as calculate_population_in_need: combines calculate_raster_change_detection's before/after pixel diff with fetc |
+| [`calculate_design_flood`](More-tools-by-module#calculate_design_flood) | design flood tool | Compute a design flood hydrograph (peak discharge in m3/s, time to peak, runoff volume) for a basin from a rainfall depth over a stated duration, a runoff curve number and a time of concentration, wit |
 | [`calculate_hand`](More-tools-by-module#calculate_hand) | terrain flood tools | Calculate HAND (Height Above Nearest Drainage): for each cell, how many metres it stands above the stream cell it drains to, using the same D8 chain and a stream threshold (threshold_km2, default 1, o |
 | [`calculate_health_rates`](More-tools-by-module#calculate_health_rates) | health rates tool | Compute disease or incident RATES for areas from a case count and a population: the crude rate per 100,000 (or per), its 95% interval, the RELATIVE RISK (area rate over the overall rate), the indirect |
 | [`calculate_length`](Vector-and-Geoprocessing#calculate_length) | Vector & Geoprocessing | Calculate line length in meters and write it into a new 'length_m' field on the layer. |
@@ -99,6 +100,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`calculate_severity_index`](Data-Analysis-and-Prediction#calculate_severity_index) | Data Analysis & Prediction | Build a composite multi-indicator severity/needs index across admin units (a simple weighted min-max index in the style of INFORM/JIAF -- exploratory analysis only: it is NOT the JIAF method, so never |
 | [`calculate_spatial_autocorrelation`](More-tools-by-module#calculate_spatial_autocorrelation) | spatial stats tool | Test whether a numeric field is spatially clustered (similar values near each other), alternating (high next to low) or no different from a random arrangement: global Moran's I with a permutation p-va |
 | [`calculate_spectral_index`](More-tools-by-module#calculate_spectral_index) | spectral index tool | Calculate a spectral index raster from band layers: NDVI (vegetation greenness), NDWI and MNDWI (open water), NDRE (crop chlorophyll), NDMI (vegetation moisture), NBR (burn severity), SAVI (vegetation |
+| [`calculate_water_surface_profile`](More-tools-by-module#calculate_water_surface_profile) | hydraulic profile tool | Model the water surface along the main channel that drains to an outlet, for a discharge you give, with the plugin's own one-dimensional steady open-channel model (standard-step method on cross-sectio |
 | [`centroid`](Vector-and-Geoprocessing#centroid) | Vector & Geoprocessing | Generate centroid points for polygon layer. |
 | [`change_field_type`](More-tools-by-module#change_field_type) | edit ops tools | Change the data type of a field to string, integer, long or double, converting the values. |
 | [`change_layer_color`](Styling-and-Labeling#change_layer_color) | Styling & Labeling | Change layer symbol fill/line color. |
@@ -108,6 +110,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`classify_facilities_by_access`](Humanitarian-Logistics#classify_facilities_by_access) | Humanitarian Logistics | Answer 'which facilities are within / beyond N hours (or N metres) of this origin' FAST. |
 | [`clear_selection`](More-tools-by-module#clear_selection) | attribute edit tools | Deselect all features: of one layer, or of every layer in the project when layer_name is omitted. |
 | [`clip_layer`](Vector-and-Geoprocessing#clip_layer) | Vector & Geoprocessing | Clip vector layer by mask layer. |
+| [`compare_with_hecras_results`](More-tools-by-module#compare_with_hecras_results) | hecras exchange tool | Compare what HEC-RAS computed with the plugin's own water surface at the same stations. |
 | [`compute_jiaf_patterns`](More-tools-by-module#compute_jiaf_patterns) | jiaf patterns | Produce the JIAF 2 intersectoral pattern outputs of Workspace 3C (support for the JIAF 2 process; not the JIAF method, not endorsed by OCHA or the IASC): where the PiN is concentrated, which units hav |
 | [`compute_jiaf_preliminary`](More-tools-by-module#compute_jiaf_preliminary) | jiaf engine | Compute the PRELIMINARY JIAF 2 figures from sector inputs (support for the JIAF 2 process; NOT the JIAF method, not endorsed by OCHA or the IASC; never call the result JIAF-compliant or official). |
 | [`convert_to_singlepart`](Vector-and-Geoprocessing#convert_to_singlepart) | Vector & Geoprocessing | Split multipart geometries (e.g. |
@@ -145,6 +148,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`execute_pyqgis_script`](System-Search-and-Scripting#execute_pyqgis_script) | System, Search & Scripting | LAST RESORT ONLY -- run this only when no other registered tool covers the task; check the rest of the tool list first, including run_allowlisted_processing_algorithm if the task is achievable via a s |
 | [`execute_read_only_sql`](Database-and-Workflows#execute_read_only_sql) | Database & Workflows | Execute a read-only SQL query against a named PostGIS connection or active project layers. |
 | [`explain_current_representation`](More-tools-by-module#explain_current_representation) | representation tools | Inspect a layer's active renderer and explain whether it fits the data distribution and geometry, flagging potential cartographic issues (such as raw count choropleth distortion or dense point crowdin |
+| [`export_hecras_geometry`](More-tools-by-module#export_hecras_geometry) | hecras exchange tool | Write the plugin's own cross-sections as a HEC-RAS GIS import file (RASImport.sdf, the documented layout of the HEC-RAS 5.0 manual, Appendix B) so an engineer can import them into HEC-RAS and run the  |
 | [`export_layer`](Export-and-Reporting#export_layer) | Export & Reporting | Export a layer to a file: a vector layer to ESRI Shapefile, GeoJSON, GPKG or KML; a raster layer to GeoTIFF (format 'tif'). |
 | [`export_layer_sld`](Styling-and-Labeling#export_layer_sld) | Styling & Labeling | Exports a vector layer's symbology to an OGC SLD (Styled Layer Descriptor 1.1.0/1.0.0) file on disk. |
 | [`export_layers_to_dxf`](Export-and-Reporting#export_layers_to_dxf) | Export & Reporting | Export one or more vector layers to a single DXF file for CAD software (AutoCAD and similar). |
@@ -257,6 +261,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`package_layers_offline`](More-tools-by-module#package_layers_offline) | data layer tools | Package vector layers into ONE GeoPackage file for offline use or hand-over, keeping their styles and metadata (QGIS native:package). |
 | [`pan_sharpening`](Raster#pan_sharpening) | Raster | Pan-sharpen multispectral raster using panchromatic band. |
 | [`parse_dms_location`](More-tools-by-module#parse_dms_location) | engineering tools | Convert a user-supplied latitude/longitude in degrees-minutes-seconds (DMS) to an exact WGS84 decimal-degree outlet coordinate. |
+| [`plan_flood_study_data`](More-tools-by-module#plan_flood_study_data) | flood study data | Plan the data for a flood or watershed study around a point, anywhere in the world: from latitude and longitude it lists the open global sources (terrain, land cover, soil, rainfall, river discharge,  |
 | [`population_access_gap`](Humanitarian-Logistics#population_access_gap) | Humanitarian Logistics | Compute how many people, and what percentage of a population base, are BEYOND a given travel distance/time from the nearest facility -- e.g. |
 | [`print_map`](Export-and-Reporting#print_map) | Export & Reporting | Export current QGIS map canvas view to a PDF document or PNG/JPG image. |
 | [`raster_attribute_table`](More-tools-by-module#raster_attribute_table) | raster inspect tools | Read the attribute table of a classified raster (value, class name, colour, pixel count and so on), the table QGIS shows under Layer Properties > Attribute Table. |
