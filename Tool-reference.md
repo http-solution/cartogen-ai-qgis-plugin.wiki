@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **336 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **343 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 183 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 190 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (336)
+## All tools, A to Z (343)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -56,6 +56,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`analyze_incident_trend`](Data-Analysis-and-Prediction#analyze_incident_trend) | Data Analysis & Prediction | Is incident density in each zone rising or falling over time -- e.g. |
 | [`analyze_layer_for_visualization`](More-tools-by-module#analyze_layer_for_visualization) | representation tools | Analyze a layer's geometry, feature count, spatial density, overlap ratio, and attribute semantics (rates vs raw counts, nominals, temporal) to inform cartographic representation decisions. |
 | [`apply_categorized_style`](Styling-and-Labeling#apply_categorized_style) | Styling & Labeling | Apply categorized style renderer based on field values. |
+| [`apply_engineering_look`](More-tools-by-module#apply_engineering_look) | terrain flood tools | Give an engineering result its drawing look: look='cut_fill' draws a cut and fill raster (calculate_cut_fill) with a diverging ramp centred on zero (cut in reds, fill in blues, no change white) and a  |
 | [`apply_graduated_style`](Styling-and-Labeling#apply_graduated_style) | Styling & Labeling | Apply smart graduated choropleth style analyzing field distribution for optimal breaks. |
 | [`apply_graduated_symbol_style`](Styling-and-Labeling#apply_graduated_symbol_style) | Styling & Labeling | Apply a graduated (proportional) SYMBOL SIZE style to a point layer -- circles scaled from a minimum to a maximum size based on a numeric field, analyzing the field's distribution for optimal class br |
 | [`apply_heatmap_style`](Styling-and-Labeling#apply_heatmap_style) | Styling & Labeling | Apply heatmap renderer to point layer with transparent zero-density baseline so basemaps remain visible. |
@@ -81,7 +82,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`calculate_allocation_envelope`](More-tools-by-module#calculate_allocation_envelope) | allocation tools | Split a budget the user gives across areas in proportion to need (optionally times population), with optional ceiling and floor per area, optional rounding, and areas below a need threshold left out. |
 | [`calculate_area`](Vector-and-Geoprocessing#calculate_area) | Vector & Geoprocessing | Calculate polygon area in square meters and write it into a new 'area_sqm' field on the layer. |
 | [`calculate_change_matrix`](More-tools-by-module#calculate_change_matrix) | raster change tool | From-to change matrix between two CLASS rasters (for example land cover in two years): how many cells, hectares and percent moved from each class to each other class, plus per-class persistence, loss, |
+| [`calculate_cut_fill`](More-tools-by-module#calculate_cut_fill) | terrain flood tools | Calculate cut and fill volumes between two DEMs (a before and an after surface, for example existing ground and a design grade): per-cell difference = after minus before, FILL where after is higher, C |
 | [`calculate_damage_exposure_severity`](Data-Analysis-and-Prediction#calculate_damage_exposure_severity) | Data Analysis & Prediction | Composite post-crisis damage-and-exposure assessment, in the same thin-composite pattern as calculate_population_in_need: combines calculate_raster_change_detection's before/after pixel diff with fetc |
+| [`calculate_hand`](More-tools-by-module#calculate_hand) | terrain flood tools | Calculate HAND (Height Above Nearest Drainage): for each cell, how many metres it stands above the stream cell it drains to, using the same D8 chain and a stream threshold (threshold_km2, default 1, o |
 | [`calculate_health_rates`](More-tools-by-module#calculate_health_rates) | health rates tool | Compute disease or incident RATES for areas from a case count and a population: the crude rate per 100,000 (or per), its 95% interval, the RELATIVE RISK (area rate over the overall rate), the indirect |
 | [`calculate_length`](Vector-and-Geoprocessing#calculate_length) | Vector & Geoprocessing | Calculate line length in meters and write it into a new 'length_m' field on the layer. |
 | [`calculate_mcda_ranking`](More-tools-by-module#calculate_mcda_ranking) | mcda tools | Rank areas (or any features) on several weighted criteria and test how much the ranking depends on the weights. |
@@ -125,6 +128,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`delaunay_triangulation`](Vector-and-Geoprocessing#delaunay_triangulation) | Vector & Geoprocessing | Generate a Delaunay triangulation from a point layer -- a mesh of non-overlapping triangles connecting the points, useful as a basis for terrain interpolation or network-like proximity analysis. |
 | [`delete_features`](More-tools-by-module#delete_features) | attribute edit tools | Delete features from a layer: those matching an expression, or the currently selected ones (only_selected). |
 | [`delete_field`](More-tools-by-module#delete_field) | attribute edit tools | Delete a field (column) and all its values from a layer. |
+| [`delineate_subbasins`](More-tools-by-module#delineate_subbasins) | terrain flood tools | Divide the ground of a DEM into sub-basins, one for every stream reach (the reaches of extract_stream_network at the same threshold): each cell goes to the reach its water drains into. |
 | [`delineate_watershed`](More-tools-by-module#delineate_watershed) | watershed tools | Delineate the watershed upstream of an outlet point on a DEM in the project and MEASURE it: basin area, longest hydraulic flow path, H (elevation drop along it), main-channel slope and the Kirpich tim |
 | [`design_sampling_frame`](More-tools-by-module#design_sampling_frame) | sampling tools | Design a household/community survey sample (e.g. |
 | [`detect_spatial_clusters`](More-tools-by-module#detect_spatial_clusters) | cluster scan tool | Find the most likely CLUSTER of excess cases with Kulldorff's circular spatial scan statistic (Poisson model): it tries circles of every size around every area, scores each by how many more cases it h |
@@ -153,6 +157,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`export_workflow_file`](More-tools-by-module#export_workflow_file) | workflow file tools | Save the steps that made one or more result layers as a shareable workflow file (.cgworkflow.json) that a colleague can open, read and run on their own layers. |
 | [`extract_features_from_imagery`](AI-Imagery-Feature-Extraction#extract_features_from_imagery-two-phase) | AI Imagery Feature Extraction | Extract object boundary polygons from a loaded raster using a class-agnostic segmentation model (FastSAM) -- for a specific image the user actually has (a fresh drone/satellite photo, a scanned map),  _(two-phase)_ |
 | [`extract_pdf_tables`](Reporting-and-Document-Analysis#extract_pdf_tables-network-only) | Reporting & Document Analysis | Extract structured tables from a PDF file -- e.g. _(network-only)_ |
+| [`extract_stream_network`](More-tools-by-module#extract_stream_network) | terrain flood tools | Extract the stream (drainage) network from a DEM: D8 flow directions after depression filling, then every cell that collects at least a threshold of cells upstream is channel. |
 | [`extract_word_tables`](Reporting-and-Document-Analysis#extract_word_tables-network-only) | Reporting & Document Analysis | Extract structured tables from a Word (.docx) document as rows of column values, instead of flattened text. _(network-only)_ |
 | [`fetch_building_footprints`](Humanitarian-Data-HDX-OSM-geoBoundaries#fetch_building_footprints-two-phase) | Humanitarian Data (HDX / OSM / geoBoundaries) | Download building footprint polygons for an area of interest from Microsoft's Global ML Building Footprints dataset (1B+ buildings, 225 countries/regions, CDLA Permissive 2.0 license) -- for baseline  _(two-phase)_ |
 | [`fetch_dem`](More-tools-by-module#fetch_dem) | dem tools | Download elevation (a DEM raster) for an area from the Copernicus DEM GLO-30 open dataset (about 30 m, no account or key needed) and add it to the project. |
@@ -175,6 +180,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`find_processing_algorithm`](More-tools-by-module#find_processing_algorithm) | processing allowlist tools | Search the approved QGIS Processing algorithms by a few words (for example 'densify', 'polygons to lines', 'smooth') and get each match's id, name and exact parameter names with types and defaults, re |
 | [`find_tools`](More-tools-by-module#find_tools) | tool discovery | Look up which tools can do a step you were not given a tool for (for example 'contour lines', 'split a line by polygons', 'download elevation'). |
 | [`fix_geometries`](Vector-and-Geoprocessing#fix_geometries) | Vector & Geoprocessing | Fix invalid geometries in vector layer. |
+| [`flood_footprint_bathtub`](More-tools-by-module#flood_footprint_bathtub) | terrain flood tools | Make a STATIC flood footprint ('bathtub'): every DEM cell below water_level_m (metres, in the DEM's own height datum) that is connected to a flood source is flooded, with its depth = level minus groun |
 | [`forecast_trend`](Data-Analysis-and-Prediction#forecast_trend) | Data Analysis & Prediction | Project a simple linear trend forward from historical numeric data already in a layer's attribute table (e.g. |
 | [`gemini_grounded_search`](System-Search-and-Scripting#gemini_grounded_search-two-phase) | System, Search & Scripting | Search the live web using Gemini's native Google Search grounding for real-time, source-cited facts. _(two-phase)_ |
 | [`generate_chart`](Reporting-and-Document-Analysis#generate_chart-network-only) | Reporting & Document Analysis | Generate a bar, pie, or line chart image from labeled numeric data -- for statistical comparisons a map can't show (funding by cluster, incidents over time, casualties by district). _(network-only)_ |
@@ -357,6 +363,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`update_task`](Task-and-Memory-Management#update_task-task-management) | Task & Memory Management | Update status of a task in current plan (TODO, IN_PROGRESS, PREVIEW_READY, CONFIRMED, DONE, FAILED). _(task-management)_ |
 | [`validate_schema`](More-tools-by-module#validate_schema) | schema contract tools | Check a vector layer's fields -- presence, type, and any controlled-vocabulary values -- against a named schema contract (see list_schema_contracts for available names). |
 | [`verify_crs_compatibility`](Vector-and-Geoprocessing#verify_crs_compatibility) | Vector & Geoprocessing | Check if two layers share compatible Coordinate Reference Systems. |
+| [`viewshed_analysis`](More-tools-by-module#viewshed_analysis) | terrain flood tools | Work out what can be seen from a point: a viewshed on a DEM using GDAL's own viewshed (line of sight over the terrain). |
 | [`voronoi_polygons`](Vector-and-Geoprocessing#voronoi_polygons) | Vector & Geoprocessing | Generate Voronoi polygons (Thiessen polygons) from a point layer -- each polygon covers the area closest to its point. |
 | [`web_research`](More-tools-by-module#web_research-network-only) | web research tools | Search the internet and get back real results with their SOURCES: title, URL, outlet, date and snippet. _(network-only)_ |
 | [`weighted_overlay_analysis`](Raster#weighted_overlay_analysis) | Raster | Combine multiple rasters into a single weighted suitability/risk surface -- e.g. |
