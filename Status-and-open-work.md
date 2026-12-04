@@ -1,12 +1,12 @@
 > This page comes from [`site/content/project/status.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/project/status.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 <div class="callout warn"><strong>A snapshot, not a live feed</strong>
-Written for build 1.20.0-rc11 on 2026-12-04. The <a href="Implementation-tracker">implementation tracker</a>, the <a href="Bug-tracker">bug tracker</a> and the <a href="Changelog">changelog</a> are the living record; where this page and they differ, they win.
+Written for build 1.20.0 on 2026-12-04. The <a href="Implementation-tracker">implementation tracker</a>, the <a href="Bug-tracker">bug tracker</a> and the <a href="Changelog">changelog</a> are the living record; where this page and they differ, they win.
 </div>
 
 ## Where the project is
 
-Cartogen AI is a **release-candidate series** for 1.16.0 (current build 1.20.0-rc11); the last stable release is v1.15.6. Each release states whether it was checked by CI only or also by hand.
+Cartogen AI is a **release-candidate series** for 1.16.0 (current build 1.20.0); the last stable release is v1.15.6. Each release states whether it was checked by CI only or also by hand.
 
 | Checked by | State |
 |---|---|
