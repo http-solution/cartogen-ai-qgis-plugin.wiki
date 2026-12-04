@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **350 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **351 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 197 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 198 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (350)
+## All tools, A to Z (351)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -180,6 +180,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`field_statistics`](Vector-and-Geoprocessing#field_statistics) | Vector & Geoprocessing | Compute summary statistics (count, sum, mean, median, min, max, stdev, range) for a numeric field across every feature in a layer -- a flat project-wide summary, not per-zone (use zonal_statistics for |
 | [`finalize_jiaf_results`](More-tools-by-module#finalize_jiaf_results) | jiaf review | Apply the recorded JIAF 2 group decisions to the preliminary figures and report the FINAL results (support for the JIAF 2 process; NOT the JIAF method, not endorsed by OCHA or the IASC; never call the |
 | [`find_broken_layers`](More-tools-by-module#find_broken_layers) | data source tools | List the project layers whose data source cannot be read (moved or deleted file, lost drive) with the path they point to. |
+| [`find_hdx_official_datasets`](More-tools-by-module#find_hdx_official_datasets-network-only) | hdx resource tool | List the official OCHA Common Operational Datasets (COD) that HDX has for a country: administrative boundaries (cod-ab, with P-codes) and population statistics (cod-ps), each with its licence as HDX l _(network-only)_ |
 | [`find_incident_reports`](More-tools-by-module#find_incident_reports-two-phase) | incident search tools | Find incident and hazard reports for a country / place and a time window from a FIXED list of reliable sources, with the source, its rating and a link on every record: GDACS (UN alerts), USGS (earthqu _(two-phase)_ |
 | [`find_nearest_features`](Vector-and-Geoprocessing#find_nearest_features) | Vector & Geoprocessing | For each feature in input_layer, find the nearest feature(s) in near_layer and join it (plus the nearest feature's attributes) -- e.g. |
 | [`find_processing_algorithm`](More-tools-by-module#find_processing_algorithm) | processing allowlist tools | Search the approved QGIS Processing algorithms by a few words (for example 'densify', 'polygons to lines', 'smooth') and get each match's id, name and exact parameter names with types and defaults, re |

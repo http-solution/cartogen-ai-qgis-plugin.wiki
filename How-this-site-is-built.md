@@ -12,7 +12,7 @@ This site is **built from the repository**, so it cannot drift from the code or 
 
 Mirrored pages carry a note saying which file they mirror; to correct one, edit that file. **Frozen historical documents are never rewritten**: they are listed on [All documents](All-documents) and the archive index and linked to GitHub.
 
-Numbers such as the version, tool count, task count and test count are filled in from the repository at build time (`1.20.0`, `350`, `867`).
+Numbers such as the version, tool count, task count and test count are filled in from the repository at build time (`1.20.0`, `351`, `867`).
 
 ## Build locally
 

@@ -778,6 +778,14 @@ Fetch live hazard data (NASA active fires, NASA EONET natural events, GDACS disa
 
 ## hdx_resource_tool
 
+### `find_hdx_official_datasets` _(network-only)_
+
+List the official OCHA Common Operational Datasets (COD) that HDX has for a country: administrative boundaries (cod-ab, with P-codes) and population statistics (cod-ps), each with its licence as HDX lists it, how recently it changed, its file formats and the tool to load it. Also says which official dataset is MISSING for that country and what to use instead (coverage is uneven: for example HDX has no COD boundaries for Jordan). Use it before downloading boundaries or population figures for a country so the answer rests on an official source or says plainly that none exists. Read-only.
+
+| Parameter | Type | Required | Description |
+|---|---|---|---|
+| `iso3` | string | yes | 3-letter ISO country code, e.g. 'YEM'. |
+
 ### `load_hdx_resource` _(two-phase)_
 
 Load one file of a Humanitarian Data Exchange (HDX) dataset onto the map. Use it after search_hdx_datasets: pass the dataset's `name` and, if you want a particular file, its resource id or part of its name (otherwise the best openable format is chosen, GeoJSON first). Opens GeoJSON, GeoPackage, zipped shapefile, KML/KMZ, CSV, XLSX and GeoTIFF files that HDX itself hosts; a link to another website is refused, a dataset available only on request is refused, and a large file waits for the person's Apply. The reply carries the dataset's publisher, licence as HDX lists it, dates, caveats and the other files of the dataset, and the layer keeps its source for reports. For national admin boundaries with P-codes use fetch_hdx_admin_boundaries instead.
