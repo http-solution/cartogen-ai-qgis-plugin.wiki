@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **349 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **350 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 196 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 197 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (349)
+## All tools, A to Z (350)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -240,6 +240,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`list_schema_contracts`](More-tools-by-module#list_schema_contracts) | schema contract tools | List the machine-readable dataset schema contracts available to validate_schema (currently health_facilities and admin2 -- see validators/contracts/*.json). |
 | [`list_tools_by_operation_type`](More-tools-by-module#list_tools_by_operation_type) | tool operations tools | List every registered tool classified under one operation-type category (READ, CREATE, MODIFY, DELETE, or PUBLISH). |
 | [`load_3w_data`](Reporting-and-Document-Analysis#load_3w_data) | Reporting & Document Analysis | Read a 3W/4W ('who does what where/when') CSV or Excel file -- the standard humanitarian operational-presence dataset, one row per activity with an organization, admin unit, and usually a sector/clust |
+| [`load_hdx_resource`](More-tools-by-module#load_hdx_resource-two-phase) | hdx resource tool | Load one file of a Humanitarian Data Exchange (HDX) dataset onto the map. _(two-phase)_ |
 | [`load_layer_definition`](More-tools-by-module#load_layer_definition) | data layer tools | Load a QGIS layer definition file (.qlr) into the project: the layers it holds come with their styles. |
 | [`load_layer_style`](Styling-and-Labeling#load_layer_style) | Styling & Labeling | Loads a previously saved .qml style file (from save_layer_style, or exported manually via QGIS's own Layer Properties -> Symbology -> Style -> Save Style) onto a layer, replacing its current symbology |
 | [`load_layout_template`](More-tools-by-module#load_layout_template) | layout item tools | Create a new print layout from a template file (.qpt) made by save_layout_template or QGIS. |
