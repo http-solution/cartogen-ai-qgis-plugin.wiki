@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **348 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **349 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 195 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 196 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (348)
+## All tools, A to Z (349)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -110,6 +110,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`classify_facilities_by_access`](Humanitarian-Logistics#classify_facilities_by_access) | Humanitarian Logistics | Answer 'which facilities are within / beyond N hours (or N metres) of this origin' FAST. |
 | [`clear_selection`](More-tools-by-module#clear_selection) | attribute edit tools | Deselect all features: of one layer, or of every layer in the project when layer_name is omitted. |
 | [`clip_layer`](Vector-and-Geoprocessing#clip_layer) | Vector & Geoprocessing | Clip vector layer by mask layer. |
+| [`compare_flood_depth_rasters`](More-tools-by-module#compare_flood_depth_rasters) | hecras depth compare | Compare the plugin's flood-depth raster with a flood-depth raster exported from HEC-RAS (RAS Mapper > export depth grid, a GeoTIFF). |
 | [`compare_with_hecras_results`](More-tools-by-module#compare_with_hecras_results) | hecras exchange tool | Compare what HEC-RAS computed with the plugin's own water surface at the same stations. |
 | [`compute_jiaf_patterns`](More-tools-by-module#compute_jiaf_patterns) | jiaf patterns | Produce the JIAF 2 intersectoral pattern outputs of Workspace 3C (support for the JIAF 2 process; not the JIAF method, not endorsed by OCHA or the IASC): where the PiN is concentrated, which units hav |
 | [`compute_jiaf_preliminary`](More-tools-by-module#compute_jiaf_preliminary) | jiaf engine | Compute the PRELIMINARY JIAF 2 figures from sector inputs (support for the JIAF 2 process; NOT the JIAF method, not endorsed by OCHA or the IASC; never call the result JIAF-compliant or official). |
