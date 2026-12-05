@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **351 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **352 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 198 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 199 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (351)
+## All tools, A to Z (352)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -169,6 +169,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`fetch_fts_funding_data`](Humanitarian-Data-HDX-OSM-geoBoundaries#fetch_fts_funding_data-network-only) | Humanitarian Data (HDX / OSM / geoBoundaries) | Fetch humanitarian funding data from OCHA's Financial Tracking Service (FTS) for a country's response plan -- requirements, funding received, coverage percentage, and the funding gap. _(network-only)_ |
 | [`fetch_gdacs_disaster_alerts`](More-tools-by-module#fetch_gdacs_disaster_alerts-two-phase) | hazard monitoring tools | Fetch current UN-coordinated disaster alerts from GDACS (Global Disaster Alert and Coordination System) -- earthquakes, floods, tropical cyclones, volcanoes, wildfires, droughts -- each with a human-a _(two-phase)_ |
 | [`fetch_geoboundaries`](Humanitarian-Data-HDX-OSM-geoBoundaries#fetch_geoboundaries-two-phase) | Humanitarian Data (HDX / OSM / geoBoundaries) | Download administrative boundaries from geoBoundaries API. _(two-phase)_ |
+| [`fetch_hapi_data`](More-tools-by-module#fetch_hapi_data-two-phase) | hapi tools | Put figures from OCHA's Humanitarian API (HAPI) on the map by admin area, with the source of every figure kept. _(two-phase)_ |
 | [`fetch_hdx_admin_boundaries`](Humanitarian-Data-HDX-OSM-geoBoundaries#fetch_hdx_admin_boundaries-two-phase) | Humanitarian Data (HDX / OSM / geoBoundaries) | Download OCHA's Common Operational Dataset - Administrative Boundaries (COD-AB) for a country from HDX -- the authoritative humanitarian source for admin boundaries, carrying real P-codes (the OCHA/HD _(two-phase)_ |
 | [`fetch_nasa_active_fires`](More-tools-by-module#fetch_nasa_active_fires-two-phase) | hazard monitoring tools | Fetch near-real-time active fire/thermal-anomaly detections from NASA FIRMS (VIIRS satellite instrument) for a bounding box, and load them as a point layer. _(two-phase)_ |
 | [`fetch_nasa_eonet_events`](More-tools-by-module#fetch_nasa_eonet_events-two-phase) | hazard monitoring tools | Fetch open (or closed/all) natural events from NASA EONET -- wildfires, severe storms, volcanoes, floods, sea/lake ice, drought, dust/haze, and more -- for an optional bounding box, and load them as a _(two-phase)_ |
