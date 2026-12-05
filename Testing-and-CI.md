@@ -13,7 +13,7 @@ python -m pip install mypy types-requests && mypy
 python plugin_upload.py                                 # builds the release zip
 ```
 
-The suite is **7,790 test functions in 686 files**. Tests that need QGIS or optional libraries are skipped in the offline run; the QGIS ones run in CI.
+The suite is **7,849 test functions in 691 files**. Tests that need QGIS or optional libraries are skipped in the offline run; the QGIS ones run in CI.
 
 ## What CI runs
 
@@ -23,7 +23,7 @@ Workflow `.github/workflows/tests.yml`, on every push to `main` and every pull r
 |---|---|
 | **secret-scan** | `gitleaks` over the pushed range finds no keys or tokens. |
 | **test** (Ubuntu with Python 3.10 and 3.11, Windows with 3.11) | The offline suite passes on the declared Python floor and on Windows, where real path-handling bugs have been caught. Also: byte-compile, `ruff check .` (pinned version), `mypy`, and the release-zip packaging check (the zip is built, has the right top folder, and passes the directory validator). |
-| **qgis-live-tests** (QGIS 4.2.2 official image, pinned by digest; a PostGIS 16 service) | Real `QgsApplication` and real Qt widgets: `tests/test_*_live.py` (199 modules) run via `tests/_ci_run_live_tests.py`, which force-collects and pumps the Qt event loop before `exitQgis()` so a known interpreter-shutdown segfault does not mask results. Includes the read-only SQL tool against a real database, the plugin load → unload → reload smoke test, and the raster, chunking, network and widget tests. |
+| **qgis-live-tests** (QGIS 4.2.2 official image, pinned by digest; a PostGIS 16 service) | Real `QgsApplication` and real Qt widgets: `tests/test_*_live.py` (201 modules) run via `tests/_ci_run_live_tests.py`, which force-collects and pumps the Qt event loop before `exitQgis()` so a known interpreter-shutdown segfault does not mask results. Includes the read-only SQL tool against a real database, the plugin load → unload → reload smoke test, and the raster, chunking, network and widget tests. |
 | **CodeQL** | Static analysis of Python, JavaScript/TypeScript and workflow files. |
 
 A control process with no plugin code is run first, so a shutdown crash that also occurs without the plugin is recognised as environmental, not a regression.
