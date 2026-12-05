@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **360 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **362 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 207 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 209 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (360)
+## All tools, A to Z (362)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -187,6 +187,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`field_statistics`](Vector-and-Geoprocessing#field_statistics) | Vector & Geoprocessing | Compute summary statistics (count, sum, mean, median, min, max, stdev, range) for a numeric field across every feature in a layer -- a flat project-wide summary, not per-zone (use zonal_statistics for |
 | [`finalize_jiaf_results`](More-tools-by-module#finalize_jiaf_results) | jiaf review | Apply the recorded JIAF 2 group decisions to the preliminary figures and report the FINAL results (support for the JIAF 2 process; NOT the JIAF method, not endorsed by OCHA or the IASC; never call the |
 | [`find_broken_layers`](More-tools-by-module#find_broken_layers) | data source tools | List the project layers whose data source cannot be read (moved or deleted file, lost drive) with the path they point to. |
+| [`find_copernicus_ems_activations`](More-tools-by-module#find_copernicus_ems_activations-network-only) | copernicus ems tools | List Copernicus Emergency Management Service rapid-mapping activations (real floods, earthquakes, fires, landslides and other events mapped from satellite images), newest first, filtered by country na _(network-only)_ |
 | [`find_hdx_official_datasets`](More-tools-by-module#find_hdx_official_datasets-network-only) | hdx resource tool | List the official OCHA Common Operational Datasets (COD) that HDX has for a country: administrative boundaries (cod-ab, with P-codes) and population statistics (cod-ps), each with its licence as HDX l _(network-only)_ |
 | [`find_hdx_security_datasets`](More-tools-by-module#find_hdx_security_datasets-network-only) | hdx security finder | Find the published data on security, access and attacks that HDX holds, by topic, optionally for one country: aid_worker_incidents (Aid Worker Security Database), attacks_on_health_care (Insecurity In _(network-only)_ |
 | [`find_incident_reports`](More-tools-by-module#find_incident_reports-two-phase) | incident search tools | Find incident and hazard reports for a country / place and a time window from a FIXED list of reliable sources, with the source, its rating and a link on every record: GDACS (UN alerts), USGS (earthqu _(two-phase)_ |
@@ -250,6 +251,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`list_schema_contracts`](More-tools-by-module#list_schema_contracts) | schema contract tools | List the machine-readable dataset schema contracts available to validate_schema (currently health_facilities and admin2 -- see validators/contracts/*.json). |
 | [`list_tools_by_operation_type`](More-tools-by-module#list_tools_by_operation_type) | tool operations tools | List every registered tool classified under one operation-type category (READ, CREATE, MODIFY, DELETE, or PUBLISH). |
 | [`load_3w_data`](Reporting-and-Document-Analysis#load_3w_data) | Reporting & Document Analysis | Read a 3W/4W ('who does what where/when') CSV or Excel file -- the standard humanitarian operational-presence dataset, one row per activity with an organization, admin unit, and usually a sector/clust |
+| [`load_copernicus_ems_activation`](More-tools-by-module#load_copernicus_ems_activation-two-phase) | copernicus ems tools | Put one Copernicus EMS rapid-mapping activation on the map: its area of interest and the layers of its delineation, grading or first-estimate product (flood extent, flood depth, damage) with the produ _(two-phase)_ |
 | [`load_hdx_resource`](More-tools-by-module#load_hdx_resource-two-phase) | hdx resource tool | Load one file of a Humanitarian Data Exchange (HDX) dataset onto the map. _(two-phase)_ |
 | [`load_layer_definition`](More-tools-by-module#load_layer_definition) | data layer tools | Load a QGIS layer definition file (.qlr) into the project: the layers it holds come with their styles. |
 | [`load_layer_style`](Styling-and-Labeling#load_layer_style) | Styling & Labeling | Loads a previously saved .qml style file (from save_layer_style, or exported manually via QGIS's own Layer Properties -> Symbology -> Style -> Save Style) onto a layer, replacing its current symbology |
