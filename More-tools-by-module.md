@@ -2631,6 +2631,17 @@ Add, move or delete one vertex of one feature of a line or polygon layer: action
 | `x` | number | no | move: the new x; add: the x of the point near which the vertex is added. |
 | `y` | number | no | move: the new y; add: the y of the point near which the vertex is added. |
 
+## watershed_second_surface
+
+### `check_watershed_second_surface` _(two-phase)_
+
+Check a basin made by delineate_watershed against a SECOND, independent elevation model (AWS Terrain Tiles, a SRTM and national-model composite, instead of Copernicus GLO-30): the same outlet is delineated again and the two areas are compared. Needs no published area, so it is the check for an ungauged point. DISAGREE (the areas differ by more than 20 percent of the larger, or either basin is not confirmed whole) means do not use the basin for a design flow. AGREE is not proof: both are surface models and can share an error. Measured on 36 gauges: it flagged 7 of 9 wrong basins and 7 of 27 correct ones. Give basin_layer, the '... basin' layer from delineate_watershed. Adds no layer (the temporary ones are removed). Free, no key.
+
+| Parameter | Type | Required | Description |
+|---|---|---|---|
+| `basin_layer` | string | yes | Name of the basin polygon layer made by delineate_watershed, e.g. 'Watershed basin'. |
+| `radius_km` | number | no | Half-width of the second surface in km (default 30, 5 to 40). |
+
 ## watershed_tools
 
 ### `delineate_watershed`

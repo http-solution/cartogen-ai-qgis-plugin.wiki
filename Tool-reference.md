@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **363 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **364 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 210 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 211 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (363)
+## All tools, A to Z (364)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -107,6 +107,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`chart_field_by_category`](More-tools-by-module#chart_field_by_category) | chart layer tool | Draw a bar, pie or line chart of a layer's field by category in ONE call, with the numbers counted or summed from the layer itself: 'bar chart of smoke_zones by zone_type', 'pie chart of cases per dis |
 | [`check_pcode_hierarchy`](More-tools-by-module#check_pcode_hierarchy) | pcode validation tools | Check that each feature's child P-code (e.g. |
 | [`check_pcode_uniqueness`](More-tools-by-module#check_pcode_uniqueness) | pcode validation tools | Check that every P-code value in a layer is unique across its features -- flags duplicate admin-unit codes that would silently corrupt a P-code join in calculate_severity_index or calculate_presence_g |
+| [`check_watershed_second_surface`](More-tools-by-module#check_watershed_second_surface-two-phase) | watershed second surface | Check a basin made by delineate_watershed against a SECOND, independent elevation model (AWS Terrain Tiles, a SRTM and national-model composite, instead of Copernicus GLO-30): the same outlet is delin _(two-phase)_ |
 | [`classify_facilities_by_access`](Humanitarian-Logistics#classify_facilities_by_access) | Humanitarian Logistics | Answer 'which facilities are within / beyond N hours (or N metres) of this origin' FAST. |
 | [`clear_selection`](More-tools-by-module#clear_selection) | attribute edit tools | Deselect all features: of one layer, or of every layer in the project when layer_name is omitted. |
 | [`clip_layer`](Vector-and-Geoprocessing#clip_layer) | Vector & Geoprocessing | Clip vector layer by mask layer. |
