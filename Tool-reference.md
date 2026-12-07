@@ -1,6 +1,6 @@
 > This page is generated from the repository on every merge to `main`; changes made here are overwritten.
 
-The assistant can call **364 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
+The assistant can call **365 tools**. This reference is generated from the live tool registry (`docs/generate_tools_reference.py`), so it matches the code. Each tool lists its arguments, which are required, and what they mean.
 
 Flags you will see: **network-only** tools do HTTP or file work off the main thread; **two-phase** tools fetch on a worker thread and then build the layer on the main thread. See [Tools and routing](Tools-and-routing) and [Threads, tasks and Stop](Threads-tasks-and-Stop).
 
@@ -24,9 +24,9 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [System, Search & Scripting](System-Search-and-Scripting) | 6 | `execute_pyqgis_script`, `gemini_grounded_search`, `geocode_and_enrich`, `geocode_batch` … |
 | [Task & Memory Management](Task-and-Memory-Management) | 5 | `create_plan`, `set_task_preview`, `store_global_memory`, `store_project_memory` … |
 | [Vector & Geoprocessing](Vector-and-Geoprocessing) | 44 | `add_layer_from_path`, `apply_labels`, `buffer_analysis`, `calculate_area` … |
-| [More tools, by module](More-tools-by-module) | 211 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
+| [More tools, by module](More-tools-by-module) | 212 | `calculate_allocation_envelope`, `add_feature_from_wkt`, `add_field`, `clear_selection` … |
 
-## All tools, A to Z (364)
+## All tools, A to Z (365)
 
 | Tool | Category | What it does |
 |---|---|---|
@@ -176,6 +176,7 @@ Flags you will see: **network-only** tools do HTTP or file work off the main thr
 | [`fetch_internet_outage_events`](More-tools-by-module#fetch_internet_outage_events-network-only) | ioda tools | List recent internet disruptions detected by IODA (Georgia Tech's Internet Outage Detection and Analysis) for one country or the world: start, duration, whether it is ongoing, the detection source (ro _(network-only)_ |
 | [`fetch_nasa_active_fires`](More-tools-by-module#fetch_nasa_active_fires-two-phase) | hazard monitoring tools | Fetch near-real-time active fire/thermal-anomaly detections from NASA FIRMS (VIIRS satellite instrument) for a bounding box, and load them as a point layer. _(two-phase)_ |
 | [`fetch_nasa_eonet_events`](More-tools-by-module#fetch_nasa_eonet_events-two-phase) | hazard monitoring tools | Fetch open (or closed/all) natural events from NASA EONET -- wildfires, severe storms, volcanoes, floods, sea/lake ice, drought, dust/haze, and more -- for an optional bounding box, and load them as a _(two-phase)_ |
+| [`fetch_national_stream_network`](More-tools-by-module#fetch_national_stream_network-two-phase) | national stream tools | Add the country's own mapped stream network around a point as a line layer, for delineate_watershed's stream_layer: Great Britain (Ordnance Survey Open Rivers) and Canada (National Hydro Network). _(two-phase)_ |
 | [`fetch_nhd_flowlines`](More-tools-by-module#fetch_nhd_flowlines-two-phase) | us hydrology data tools | Add the National Hydrography Dataset's stream lines around a point as a line layer (mapped streams and the artificial paths through lakes; canals are left out unless asked). _(two-phase)_ |
 | [`fetch_osm_features`](Humanitarian-Data-HDX-OSM-geoBoundaries#fetch_osm_features-network-only) | Humanitarian Data (HDX / OSM / geoBoundaries) | Fetch OpenStreetMap vector features via Overpass API for a bounding box. _(network-only)_ |
 | [`fetch_soilgrids_texture`](More-tools-by-module#fetch_soilgrids_texture-network-only) | land soil data tools | Get the soil texture at a point from ISRIC SoilGrids (250 m, global, free, no key): sand, silt and clay in percent for the depths 0-5, 5-15, 15-30 and 30-60 cm (also 60-100 and 100-200 on request), So _(network-only)_ |
