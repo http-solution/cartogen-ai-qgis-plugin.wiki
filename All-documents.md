@@ -29,7 +29,7 @@ Kept current as the code changes.
 | [Cartogen AI — Interactive Release Live-Test Scenarios](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/RELEASE_LIVE_TEST_SCENARIOS.md) | This runbook expands Part 2 of RELEASESMOKETEST.md into an end-user test covering all 16 functional categories. Run it from the installed candidate ZI… |
 | [Cartogen AI — Release Smoke Test Checklist](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/RELEASE_SMOKE_TEST.md) | Use RELEASELIVETESTSCENARIOS.md for the complete operator procedure. It expands the 16 categories below into three end-user scenarios with candidate-Z… |
 | [Tool Reference](Tool-reference) | Auto-generated from the live tool registry (365 tools) by docs/generatetoolsreference.py -- do not hand-edit, regenerate instead so this can never dri… |
-| [User Guide](User-guide) | Open Cartogen AI from the toolbar icon or the Plugins menu. It's a dock panel (drag it to float, or dock it left/right) — one continuous scroll, not s… |
+| [User Guide](User-guide) | Cartogen AI is built first for field mapping and humanitarian aid operations. You can ask in plain language for: base maps and P-codes (HDX, geoBounda… |
 
 ## Reports, plans, sheets and audits
 
