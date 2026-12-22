@@ -8,7 +8,7 @@ Load vector or raster file from a local path or remote URL (e.g. a GeoJSON downl
 |---|---|---|---|
 | `file_path` | string | yes |  |
 | `layer_name` | string | no |  |
-| `sublayer` | string | no | name of ONE layer/table inside a multi-layer file (GeoPackage, FileGDB, KML, GPX, SpatiaLite); omit to open the first and be told what else the file holds |
+| `sublayer` | string | no | name of ONE layer/table inside a multi-layer file (GeoPackage, FileGDB, KML, GPX, SpatiaLite), or of one data file inside a .zip (e.g. yem_admin2); omit to open the first and be told what else the file holds |
 
 ### `apply_labels`
 
