@@ -839,6 +839,7 @@ Load one file of a Humanitarian Data Exchange (HDX) dataset onto the map. Use it
 | `dataset` | string | yes | The HDX dataset name (the 'name' field from search_hdx_datasets), e.g. 'cod-ab-yem'. |
 | `resource` | string | no | Optional: a resource id, or part of a resource name, from the search result. Omit to take the best openable format. |
 | `layer_name` | string | no | Optional name for the new layer. |
+| `elsewhere_only` | boolean | no | Set true when the person asks for a file of the dataset that is NOT hosted by HDX (or asks whether there is one): nothing is loaded; the answer lists such files as links, or says there are none. Never load a file just to see what a dataset holds. |
 
 ## hdx_security_finder
 
