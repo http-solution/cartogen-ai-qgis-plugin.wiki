@@ -1,7 +1,7 @@
 > This page comes from [`site/content/project/status.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/project/status.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 <div class="callout warn"><strong>A snapshot, not a live feed</strong>
-Written for build 1.20.0 on 2026-12-22. The <a href="Implementation-tracker">implementation tracker</a>, the <a href="Bug-tracker">bug tracker</a> and the <a href="Changelog">changelog</a> are the living record; where this page and they differ, they win.
+Written for build 1.20.0 on 2026-12-23. The <a href="Implementation-tracker">implementation tracker</a>, the <a href="Bug-tracker">bug tracker</a> and the <a href="Changelog">changelog</a> are the living record; where this page and they differ, they win.
 </div>
 
 ## Where the project is
@@ -10,7 +10,7 @@ Cartogen AI is a **release-candidate series** for 1.16.0 (current build 1.20.0);
 
 | Checked by | State |
 |---|---|
-| **Offline test suite** (8,603 test functions) | Passing on every merged change, on Python 3.10 and 3.11 and Windows, plus `ruff` and `mypy`. |
+| **Offline test suite** (8,615 test functions) | Passing on every merged change, on Python 3.10 and 3.11 and Windows, plus `ruff` and `mypy`. |
 | **QGIS 4.2.2 live tests in CI** | Passing, including the widget, network, chunking, raster and PostGIS tests. |
 | **A person in desktop QGIS** | **Partial.** The last full hand run was rc22 (2026-10-09). The rc37 pack was run on 2026-10-13: of 23 rows, 17 passed, 2 were inconclusive, 2 were not recorded and 2 optional rows were skipped. Rows for rc23 to rc36 and most of the 179 older rows have **not** been hand-run. |
 
