@@ -1,4 +1,4 @@
-> This page mirrors [`docs/IMPLEMENTATION_TRACKER.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/IMPLEMENTATION_TRACKER.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page mirrors [`docs/IMPLEMENTATION_TRACKER.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/IMPLEMENTATION_TRACKER.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 > **Current status (2026-11-05, HY-2 sweep).** The opening paragraphs below are the 2026-09-20 snapshot (177 tools, 1,958 tests, `v1.16.0-rc1`) and are **history**, kept as written.
 > Today: 336 tools in the live registry, about 6,000 offline tests, 162 guarded features in `docs/FEATURE_LEDGER.json`, 60 plans in `docs/plans/`, version 1.18.5 with 1.18.6 held.

@@ -1,4 +1,4 @@
-> This page mirrors [`docs/HUMANITARIAN_MAPPING_TASK_REFERENCE.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_MAPPING_TASK_REFERENCE.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page mirrors [`docs/HUMANITARIAN_MAPPING_TASK_REFERENCE.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_MAPPING_TASK_REFERENCE.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 This reference taxonomy defines the humanitarian mapping work Cartogen AI should support. It is used to guide tool coverage, prompt examples, workflow design, acceptance testing, and future QGIS processing features.
 

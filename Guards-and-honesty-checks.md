@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/guards.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/guards.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/guards.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/guards.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 A language model can answer confidently with things that did not happen. Prompt rules alone do not stop that (the first hand tests showed it), so Cartogen AI adds **deterministic, code-level checks**. Each is small, pure where possible, and unit-tested without a model. None is a second AI; none is a guarantee. They narrow what can go wrong and make the rest visible.
 

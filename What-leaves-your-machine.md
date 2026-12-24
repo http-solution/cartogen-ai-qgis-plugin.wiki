@@ -1,4 +1,4 @@
-> This page comes from [`site/content/security/privacy.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/security/privacy.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/security/privacy.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/security/privacy.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 **Short version.** Everything you type, and what the tools it calls surface, goes to the model provider you chose, using your own key. If that is **Ollama**, nothing leaves your machine. Nothing is sent to the Cartogen project: there is no Cartogen server in the loop.
 
@@ -45,4 +45,4 @@ The egress gate does **not** cover the model repeating in its prose something it
 
 - **No data minimisation or redaction** is built into the tool-calling path: the plugin does not know what counts as personal or special-category data in your context, which is a legal judgement, not an engineering one.
 - **No hosted, private-enclave option** exists. Every request goes straight from your machine to the provider you configured.
-- **The 2026-09-01 GDPR review and DPIA worksheet** are code-level starting points, not legal sign-off: see [GDPR compliance review](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/GDPR_COMPLIANCE_REVIEW.docx), [DPIA screening worksheet](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/DPIA_SCREENING_WORKSHEET.docx) and the [hosted-account addendum](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/GDPR_HOSTED_ACCOUNT_ADDENDUM_2026-09-08.md).
+- **The 2026-09-01 GDPR review and DPIA worksheet** are code-level starting points, not legal sign-off: see [GDPR compliance review](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/GDPR_COMPLIANCE_REVIEW.docx), [DPIA screening worksheet](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/DPIA_SCREENING_WORKSHEET.docx) and the [hosted-account addendum](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/GDPR_HOSTED_ACCOUNT_ADDENDUM_2026-09-08.md).

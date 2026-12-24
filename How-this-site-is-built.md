@@ -1,4 +1,4 @@
-> This page comes from [`site/content/development/site.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/development/site.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/development/site.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/development/site.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 This site is **built from the repository**, so it cannot drift from the code or the living documents. There is no hand-maintained copy.
 

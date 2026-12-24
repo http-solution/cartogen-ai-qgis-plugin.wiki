@@ -1,4 +1,4 @@
-> This page comes from [`site/content/development/live-testing.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/development/live-testing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/development/live-testing.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/development/live-testing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 CI proves the code behaves inside QGIS 4.2.2 against test servers and fakes. It cannot prove that the plugin works in a person's desktop with a real model and real data. The **live test pack** is the procedure for that. Nothing in a release counts as hand-tested until a row has been run by a person and has evidence.
 
@@ -40,7 +40,7 @@ A screenshot named for the row, the Activity panel showing the tool call, the la
 
 ## What the most recent hand test found
 
-The rc37 run ([report](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/RC37_LIVE_TEST_REPORT_2026-10-13.md)) was driven by an automated tester, then re-judged against the evidence and the code: 17 of 23 rows passed, two were inconclusive (Stop was never exercised against a running job), two were not recorded and two optional rows were skipped. It found a registration bug (fixed in rc38), a false "step did not run" note (rc38) and invented incidents added after empty searches (fixed in rc39). It also showed that three "failures" were wrong expectations in the rows themselves, which were corrected.
+The rc37 run ([report](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/RC37_LIVE_TEST_REPORT_2026-10-13.md)) was driven by an automated tester, then re-judged against the evidence and the code: 17 of 23 rows passed, two were inconclusive (Stop was never exercised against a running job), two were not recorded and two optional rows were skipped. It found a registration bug (fixed in rc38), a false "step did not run" note (rc38) and invented incidents added after empty searches (fixed in rc39). It also showed that three "failures" were wrong expectations in the rows themselves, which were corrected.
 
 ## Reporting
 

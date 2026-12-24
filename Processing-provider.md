@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/processing.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/processing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/processing.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/processing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 The plugin registers a **QGIS Processing provider** (`id` `cartogen`, shown as *Cartogen AI*) so analyses can be used without the chat: in the Processing Toolbox, the Graphical Model Designer, batch processing and the headless `qgis_process` CLI.
 

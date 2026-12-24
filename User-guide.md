@@ -1,12 +1,12 @@
-> This page mirrors [`docs/USER_GUIDE.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/USER_GUIDE.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page mirrors [`docs/USER_GUIDE.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/USER_GUIDE.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 ## Humanitarian aid operations
 
-Cartogen AI is built first for field mapping and humanitarian aid operations. You can ask in plain language for: base maps and P-codes (HDX, geoBoundaries, OpenStreetMap, building footprints), survey sampling and population exposure, service areas, travel times and delivery routes, severity and people-in-need analysis (JIAF/INFORM-style), 3W/4W coverage gaps, funding and allocation ranking, and monitoring of hazards such as floods, fires, earthquakes and conflict events with a situation dashboard. Sensitive layers need your confirmation before they are exported or sent to a cloud model, and where a number is a judgement call (a trigger threshold, a criteria weight) the agent asks you for it. <p align="center"><img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/layout-sitrep-yemen-health.png" alt="Situation-report layout: health facilities per governorate in Yemen" width="640"></p>
+Cartogen AI is built first for field mapping and humanitarian aid operations. You can ask in plain language for: base maps and P-codes (HDX, geoBoundaries, OpenStreetMap, building footprints), survey sampling and population exposure, service areas, travel times and delivery routes, severity and people-in-need analysis (JIAF/INFORM-style), 3W/4W coverage gaps, funding and allocation ranking, and monitoring of hazards such as floods, fires, earthquakes and conflict events with a situation dashboard. Sensitive layers need your confirmation before they are exported or sent to a cloud model, and where a number is a judgement call (a trigger threshold, a criteria weight) the agent asks you for it. <p align="center"><img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/layout-sitrep-yemen-health.png" alt="Situation-report layout: health facilities per governorate in Yemen" width="640"></p>
 
-That layout was made by the plugin from public data (geoBoundaries and OpenStreetMap via HDX). Follow the whole example, step by step, in [HUMANITARIAN_WALKTHROUGH.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_WALKTHROUGH.md).
+That layout was made by the plugin from public data (geoBoundaries and OpenStreetMap via HDX). Follow the whole example, step by step, in [HUMANITARIAN_WALKTHROUGH.md](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_WALKTHROUGH.md).
 
-**More guides:** [Providers and connections](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/PROVIDERS_AND_CONNECTIONS.md) (including working offline with Ollama) · [Settings reference](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/SETTINGS_REFERENCE.md) · [Outputs and layouts](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/OUTPUTS_AND_LAYOUTS.md) · [Integrations](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/INTEGRATIONS.md) (Processing Toolbox, MCP server, workflow files) · [Tools by task](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/TOOLS_BY_TASK.md) · [Testing and CI](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/TESTING_AND_AUTOPILOT.md).
+**More guides:** [Providers and connections](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/PROVIDERS_AND_CONNECTIONS.md) (including working offline with Ollama) · [Settings reference](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/SETTINGS_REFERENCE.md) · [Outputs and layouts](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/OUTPUTS_AND_LAYOUTS.md) · [Integrations](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/INTEGRATIONS.md) (Processing Toolbox, MCP server, workflow files) · [Tools by task](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/TOOLS_BY_TASK.md) · [Testing and CI](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/TESTING_AND_AUTOPILOT.md).
 
 ## The panel
 
@@ -27,7 +27,7 @@ itself — it opens a standalone window with the provider list, quick tips, and 
 prompts (built from the same data as this guide so it can't drift out of sync), and shows
 the installed version number at the top of its own content.
 
-<p align="center"><img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/dock-panel.png" alt="The Cartogen AI dock panel" width="420"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/dock-panel.png" alt="The Cartogen AI dock panel" width="420"></p>
 
 ### First launch
 
@@ -95,7 +95,7 @@ may exist that are not listed: type them in. Leave it on Auto to use the program
 The Antigravity connection is new and has not been run against a real `agy` yet (the same "experimental"
 label as the other two applies); if it fails, the message says which step.
 
-<p align="center"><img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/settings-dialog.png" alt="Settings dialog — provider connection, API key, NASA FIRMS key, and privacy toggles" width="380"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/settings-dialog.png" alt="Settings dialog — provider connection, API key, NASA FIRMS key, and privacy toggles" width="380"></p>
 
 **NASA FIRMS API Key** (optional) — only needed for `fetch_nasa_active_fires` (live
 satellite fire/thermal-anomaly monitoring, see "Live hazard monitoring" below). Every
@@ -200,7 +200,7 @@ Type a request and press **Enter** (Shift+Enter for a new line) or click the **s
 button** (the arrow, right of the input box). For example prompts, see
 `Plugins → Cartogen AI → Help`.
 
-<p align="center"><img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/example-jordan-admin1-chat.png" alt="A real request and reply: one tool call line with Details, then the reply naming the layer, its source and licence" width="440"><br><sub>A real run (QGIS 4.2.2, local Qwen 2.5 7B on Ollama); more in <a href="Worked-examples">EXAMPLES.md</a>.</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/example-jordan-admin1-chat.png" alt="A real request and reply: one tool call line with Details, then the reply naming the layer, its source and licence" width="440"><br><sub>A real run (QGIS 4.2.2, local Qwen 2.5 7B on Ollama); more in <a href="Worked-examples">EXAMPLES.md</a>.</sub></p>
 
 The reply itself is real Markdown — tables, bold text, lists, and code blocks all render
 formatted, not as raw text.
@@ -225,7 +225,7 @@ summary is expanded or collapsed — failures are never hidden behind a click.
 Click the **attach button** (paperclip, left of the input box) to attach a PDF, Word
 document, image, CSV, or Excel file.
 
-<p align="center"><img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/input-row.png" alt="The input row: attach, send, and stop buttons" width="360"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/input-row.png" alt="The input row: attach, send, and stop buttons" width="360"></p>
 
 - PDF/Word: full text is extracted and given to the agent. If the data you actually
   need is in a table (a sitrep's "IDPs by district" table, a needs-assessment
@@ -242,7 +242,7 @@ document, image, CSV, or Excel file.
 
 Optional file-parsing packages (PDF/Word/Excel support, plus PDF table extraction and
 chart generation) need to be installed via the qpip plugin dependency prompt, or
-manually — see the main [README](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/README.md). If
+manually — see the main [README](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/README.md). If
 they're missing, attaching that file type gives a clear error telling you what to
 install rather than failing silently.
 
@@ -331,7 +331,7 @@ locations, aggregate counts, and non-identifying incident logs don't).
 
 ## Sharing a workflow as a file
 
-Ask *"export this workflow as a file"* after an analysis to save its steps as a `.cgworkflow.json` file (you see the whole file and confirm before it is written). A colleague opens it with **Plugins > Cartogen AI > Open workflow file...**, reads every step, picks their own layers for the roles and presses Run; the plugin then runs the steps itself through the usual checks. A file contains no data, no code and no file paths. See [WORKFLOW_FILES.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/WORKFLOW_FILES.md) for the details and the limits.
+Ask *"export this workflow as a file"* after an analysis to save its steps as a `.cgworkflow.json` file (you see the whole file and confirm before it is written). A colleague opens it with **Plugins > Cartogen AI > Open workflow file...**, reads every step, picks their own layers for the roles and presses Run; the plugin then runs the steps itself through the usual checks. A file contains no data, no code and no file paths. See [WORKFLOW_FILES.md](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/WORKFLOW_FILES.md) for the details and the limits.
 
 ## Interactive HTML dashboards
 
@@ -435,13 +435,13 @@ Ask in plain language; the assistant picks the tool and asks you for any number 
 
 ## Showcase: example outputs
 
-These are finished map sheets from the Wadi Musa to Petra (Jordan) flash-flood screening case study, the kind of flood-exposure picture a humanitarian or preparedness team starts from. Be clear about what they are: they were drawn by a script from the plugin's colour registry as a **target look**, not by the plugin's own layout tool, and they are a screening index, not a hazard map (the sheets say so in red). What the plugin's own tools produce from the same data today is in `plugin_only_sheet.png`. Method, audit and limits: [the case study](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/case_studies/wadi_musa_petra/CASE_STUDY.md) and its audit.
+These are finished map sheets from the Wadi Musa to Petra (Jordan) flash-flood screening case study, the kind of flood-exposure picture a humanitarian or preparedness team starts from. Be clear about what they are: they were drawn by a script from the plugin's colour registry as a **target look**, not by the plugin's own layout tool, and they are a screening index, not a hazard map (the sheets say so in red). What the plugin's own tools produce from the same data today is in `plugin_only_sheet.png`. Method, audit and limits: [the case study](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/case_studies/wadi_musa_petra/CASE_STUDY.md) and its audit.
 
-![Relative flash-flood susceptibility, Wadi Musa to Petra: five classes with area shares, hatching where two elevation models disagree, key map, title block and a draft warning](https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/case_studies/wadi_musa_petra/v2_sheet1_susceptibility.png)
+![Relative flash-flood susceptibility, Wadi Musa to Petra: five classes with area shares, hatching where two elevation models disagree, key map, title block and a draft warning](https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/case_studies/wadi_musa_petra/v2_sheet1_susceptibility.png)
 
 *Relative flash-flood susceptibility (screening index, uncalibrated). Hatching marks cells where the Copernicus and SRTM elevation models disagree by two classes or more.*
 
-![Stage scenario: areas flooded at 3 m above the channel in both elevation models, and in one only](https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/case_studies/wadi_musa_petra/v2_sheet2_stage_agreement.png)
+![Stage scenario: areas flooded at 3 m above the channel in both elevation models, and in one only](https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/case_studies/wadi_musa_petra/v2_sheet2_stage_agreement.png)
 
 *Assumed 3 m stage above the channel: solid blue where both elevation models agree, hatched where only one does. Not a forecast.*
 

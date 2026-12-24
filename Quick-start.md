@@ -1,4 +1,4 @@
-> This page comes from [`site/content/quick-start.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/quick-start.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/quick-start.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/quick-start.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 This takes about five minutes. You need the plugin installed ([Install](Install)) and either an API key or a local Ollama server.
 

@@ -1,4 +1,4 @@
-> This page mirrors [`docs/EXAMPLES.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/EXAMPLES.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page mirrors [`docs/EXAMPLES.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/EXAMPLES.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 Real requests typed into Cartogen AI 1.20, what the plugin did, and what came out. Nothing on this page is a mock-up: each picture is either the
 real plugin panel, a map drawn by QGIS from the layers the plugin made, or a screenshot of desktop QGIS on Windows. The caption says which.
@@ -28,8 +28,8 @@ the tool calls it made (the "1 tool call ... Details" line), so you can always c
 | Time | about 6 minutes on the CPU runner, almost all of it the model reading the request |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/example-jordan-admin1-chat.png" alt="The Cartogen AI panel after the request: the typed request, one tool call (Fetch hdx admin boundaries), and the reply naming the layer, 12 features, the HDX source and the CC BY-IGO licence" width="380">
-  <img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/example-jordan-admin1-map.png" alt="Jordan's 12 governorates drawn by QGIS with their names" width="440"><br>
+  <img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/example-jordan-admin1-chat.png" alt="The Cartogen AI panel after the request: the typed request, one tool call (Fetch hdx admin boundaries), and the reply naming the layer, 12 features, the HDX source and the CC BY-IGO licence" width="380">
+  <img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/example-jordan-admin1-map.png" alt="Jordan's 12 governorates drawn by QGIS with their names" width="440"><br>
   <sub>Left: the real panel (QGIS 4.2.2, offscreen). Right: the layer the tool added, drawn by QGIS with the plugin's own style and labels (rendered output, not a screenshot).</sub>
 </p>
 
@@ -47,11 +47,11 @@ The licence and source go into the layer's metadata, so a layout or report made 
 | Time | about 20 minutes on the CPU runner |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/example-gdacs-alerts-map.png" alt="76 GDACS alerts on a world map, orange and red points" width="640"><br>
+  <img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/example-gdacs-alerts-map.png" alt="76 GDACS alerts on a world map, orange and red points" width="640"><br>
   <sub>The layer the tool made, drawn by QGIS in the plugin's alert colours (Orange, Red). The grey country outlines are Natural Earth data that ships with QGIS, added for context by the script; they are not part of the plugin's output.</sub>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/example-gdacs-alerts-chat.png" alt="The end of the reply: a list of drought, cyclone, earthquake and flood alerts" width="380"><br>
+<p align="center"><img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/example-gdacs-alerts-chat.png" alt="The end of the reply: a list of drought, cyclone, earthquake and flood alerts" width="380"><br>
 <sub>The end of the reply in the real panel. "Right now" here means what GDACS still lists: some alerts are from earlier weeks, and the dates are on each point. GDACS's own terms say its automated alerts need confirming before anyone acts on them; the tool passes that on when asked.</sub></p>
 
 ## 3. When the model gets it wrong, and how you see it
@@ -68,7 +68,7 @@ The model called `fetch_usgs_earthquakes(days=30, bbox=[-67.448, 30.02, 46.404, 
 Syria". It also offered to put them on the map, though the tool already had. The bounding box is in the tool call's Details, and the layer on the
 map shows the problem at once:
 
-<p align="center"><img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/example-earthquakes-wrong-area-map.png" alt="Earthquake points from the Azores to eastern Turkey, showing the bounding box was far too wide" width="560"><br>
+<p align="center"><img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/example-earthquakes-wrong-area-map.png" alt="Earthquake points from the Azores to eastern Turkey, showing the bounding box was far too wide" width="560"><br>
 <sub>The layer the tool made from the model's bounding box, drawn by QGIS (country outlines: Natural Earth, added by the script). The magnitudes, times and links on each point are USGS's own.</sub></p>
 
 **An answer with no tool behind it.** In a three-turn Yemen run (boundaries, then health facilities counted per governorate), the boundaries
@@ -77,7 +77,7 @@ answered with an error, and the plugin said so plainly. In the third turn the pe
 each governorate". The model called no tool at all, and its reply said a facilities layer had been loaded and listed counts for 21
 "governorates", with names that are not Yemeni governorates, two of them Saudi regions. The panel showed no tool line for that reply, and no new layer appeared. Nothing in the
 plugin flagged that reply; it is recorded as **BUG-2026-12-24-2** in [BUG_TRACKER.md](Bug-tracker). With a stronger model the same request
-runs `load_hdx_resource` and a count by polygon, as in the [Yemen walkthrough](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_WALKTHROUGH.md).
+runs `load_hdx_resource` and a count by polygon, as in the [Yemen walkthrough](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_WALKTHROUGH.md).
 
 The rule for any model: a figure in a reply counts only if a tool line above it produced it. Open **Details** to see the arguments and the
 result.
@@ -90,19 +90,19 @@ agent typed crisis requests into the plugin. They are cropped to the map and the
 side of the screen, is cut off.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/windows-rc23-yemen-health-rainfall.png" alt="Desktop QGIS on Windows: Yemen governorates, OpenStreetMap health facilities as points, and rainfall classes in the layer list" width="640"><br>
+  <img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/windows-rc23-yemen-health-rainfall.png" alt="Desktop QGIS on Windows: Yemen governorates, OpenStreetMap health facilities as points, and rainfall classes in the layer list" width="640"><br>
   <sub>Yemen: governorate boundaries from HDX, the OpenStreetMap health facilities (HOT export on HDX) and a rainfall layer by governorate, each with the class breaks the plugin chose.</sub>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/http-solution/cartogen-ai-qgis-plugin/main/docs/images/windows-rc23-lebanon-food-insecurity.png" alt="Desktop QGIS on Windows: Lebanon's governorates coloured by food insecurity, with class breaks in the layer list" width="640"><br>
+  <img src="https://raw.githubusercontent.com/BARON-sudo/cartogen-ai-qgis-plugin/main/docs/images/windows-rc23-lebanon-food-insecurity.png" alt="Desktop QGIS on Windows: Lebanon's governorates coloured by food insecurity, with class breaks in the layer list" width="640"><br>
   <sub>Lebanon: governorates coloured by a food-insecurity figure per governorate, in classes the plugin chose, with a second layer of health facilities per governorate below it in the layer list.</sub>
 </p>
 
 ## Print layouts and dashboards
 
-The layouts in [OUTPUTS_AND_LAYOUTS.md](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/OUTPUTS_AND_LAYOUTS.md) and the
-[Yemen walkthrough](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_WALKTHROUGH.md) (a situation report, an epidemic bulletin, an A3 poster and an HTML dashboard) were made by
+The layouts in [OUTPUTS_AND_LAYOUTS.md](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/OUTPUTS_AND_LAYOUTS.md) and the
+[Yemen walkthrough](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_WALKTHROUGH.md) (a situation report, an epidemic bulletin, an A3 poster and an HTML dashboard) were made by
 calling the plugin's layout tools directly on public data, not through a model.
 
 A layout requested through the chat in these runs ("Make an A4 print layout of the Jordan governorates with a title, legend, scale bar and

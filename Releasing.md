@@ -1,4 +1,4 @@
-> This page comes from [`site/content/development/releasing.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/development/releasing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/development/releasing.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/development/releasing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 Releases are cut by pull request. A version bump touches several user-facing texts that must agree, and a test fails until they do.
 

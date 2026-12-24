@@ -1,6 +1,6 @@
-> This page comes from [`site/content/security/overview.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/security/overview.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/security/overview.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/security/overview.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
-This page is a map of the security design. The authoritative, file-and-line-level version is [the full threat model](Threat-model-full) (`SECURITY.md`), which is written to be checked against the code rather than trusted. Report vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/http-solution/cartogen-ai-qgis-plugin/security/advisories/new), never in a public issue, and never include real keys or sensitive data.
+This page is a map of the security design. The authoritative, file-and-line-level version is [the full threat model](Threat-model-full) (`SECURITY.md`), which is written to be checked against the code rather than trusted. Report vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/security/advisories/new), never in a public issue, and never include real keys or sensitive data.
 
 ## Threat model
 

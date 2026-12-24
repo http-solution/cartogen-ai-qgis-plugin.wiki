@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/tools.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/tools.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/tools.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/tools.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 A **tool** is a Python function the model may call by name with JSON arguments. There are **365** of them. Their arguments are documented in the generated [Tool reference](Tool-reference).
 

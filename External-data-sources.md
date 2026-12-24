@@ -1,4 +1,4 @@
-> This page comes from [`site/content/reference/data-sources.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/reference/data-sources.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/reference/data-sources.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/reference/data-sources.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 Fetch tools call public services **directly from your machine** (through QGIS's network stack, so your proxy applies); the data is not routed through the model provider, although what a tool returns is then described to the model. See [What leaves your machine](What-leaves-your-machine).
 

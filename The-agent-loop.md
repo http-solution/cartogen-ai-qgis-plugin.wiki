@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/agent-loop.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/agent-loop.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/agent-loop.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/agent-loop.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 One request is one **turn**. The dock hands it to `CartogenAi.run()` on a background `QgsTask` thread; `_run_impl` runs the loop. This page follows a turn in order.
 

@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/threading.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/threading.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/threading.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/threading.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 QGIS objects (`QgsVectorLayer`, `QgsFeature`, `QgsProject`, widgets) may only be touched on the **GUI (main) thread**. An LLM turn, though, spends most of its time waiting on the network. Cartogen AI therefore splits the work:
 

@@ -1,4 +1,4 @@
-> This page comes from [`site/content/development/layout.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/development/layout.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/development/layout.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/development/layout.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 The repository is a **single tree**: one GPL v2 codebase with no second copy to keep in sync (an earlier version maintained two parallel trees; see the `[1.4.0]` changelog entry). The plugin has no build step; the only artefact is the release zip.
 

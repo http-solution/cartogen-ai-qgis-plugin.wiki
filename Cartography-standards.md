@@ -1,4 +1,4 @@
-> This page mirrors [`docs/HUMANITARIAN_CARTOGRAPHY_STANDARDS.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_CARTOGRAPHY_STANDARDS.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page mirrors [`docs/HUMANITARIAN_CARTOGRAPHY_STANDARDS.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/HUMANITARIAN_CARTOGRAPHY_STANDARDS.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 This document records the compliance standard the project owner supplied on 2026-09-03
 ("Comprehensive Humanitarian Operations and Mapping Standard Framework") and

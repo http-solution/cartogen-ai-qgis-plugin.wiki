@@ -1,4 +1,4 @@
-> This page comes from [`site/content/troubleshooting.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/troubleshooting.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/troubleshooting.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/troubleshooting.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 Everything the plugin logs goes to **View → Panels → Log Messages**, tab **Cartogen AI**. Logs record events and metadata only: never prompts, replies, tool arguments, coordinates or keys. Keep that panel open while you reproduce a problem.
 
@@ -46,4 +46,4 @@ Everything the plugin logs goes to **View → Panels → Log Messages**, tab **C
 
 1. Turn on **Record every model request and reply to a local folder (diagnostics)** and, if needed, the evidence folder in Settings. Both are off by default and store raw values, so check them before sharing.
 2. Reproduce the problem and copy the relevant Log Messages lines.
-3. Open an issue at [the tracker](https://github.com/http-solution/cartogen-ai-qgis-plugin/issues) with the plugin version (shown in Help), the QGIS version and the steps. Never paste an API key. Security problems go through [private vulnerability reporting](https://github.com/http-solution/cartogen-ai-qgis-plugin/security/advisories/new).
+3. Open an issue at [the tracker](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/issues) with the plugin version (shown in Help), the QGIS version and the steps. Never paste an API key. Security problems go through [private vulnerability reporting](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/security/advisories/new).

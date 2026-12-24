@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/overview.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/overview.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/overview.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/overview.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 Cartogen AI is a single Python package that QGIS loads as a plugin. It has no server and no build step. A request goes from the **dock panel** to an **agent** that talks to a **model provider** and calls **tools**; the tools use **PyQGIS and Processing** against your open project, and the results come back to the chat.
 

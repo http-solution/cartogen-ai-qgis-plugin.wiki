@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/ui.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/ui.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/ui.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/ui.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 All UI code lives in `core/ui/` and runs on the GUI thread. The dock is one continuous scroll, not tabs: a sticky **plan strip** for the active multi-step task sits above the chat thread, so you never switch views mid-conversation.
 

@@ -1,4 +1,4 @@
-> This page mirrors [`docs/BUG_TRACKER.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/docs/BUG_TRACKER.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page mirrors [`docs/BUG_TRACKER.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/docs/BUG_TRACKER.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 Lightweight, in-repo, git-versioned bug tracker. Created 2026-08-21 as part of setting up
 ongoing implementation tracking — this is the first version, not a backfill of every bug ever

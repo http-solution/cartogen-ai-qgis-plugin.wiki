@@ -1,4 +1,4 @@
-> This page comes from [`site/content/architecture/state.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/state.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/architecture/state.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/architecture/state.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 Cartogen AI keeps several kinds of state. Each has a different owner, lifetime and risk.
 

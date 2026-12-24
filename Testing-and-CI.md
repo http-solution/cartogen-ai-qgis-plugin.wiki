@@ -1,4 +1,4 @@
-> This page comes from [`site/content/development/testing.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/site/content/development/testing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page comes from [`site/content/development/testing.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/site/content/development/testing.md) in the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 ## Running the tests locally
 
@@ -13,7 +13,7 @@ python -m pip install mypy types-requests && mypy
 python plugin_upload.py                                 # builds the release zip
 ```
 
-The suite is **8,635 test functions in 777 files**. Tests that need QGIS or optional libraries are skipped in the offline run; the QGIS ones run in CI.
+The suite is **8,643 test functions in 778 files**. Tests that need QGIS or optional libraries are skipped in the offline run; the QGIS ones run in CI.
 
 ## What CI runs
 

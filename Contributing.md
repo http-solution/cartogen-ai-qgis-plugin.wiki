@@ -1,4 +1,4 @@
-> This page mirrors [`CONTRIBUTING.md`](https://github.com/http-solution/cartogen-ai-qgis-plugin/blob/main/CONTRIBUTING.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
+> This page mirrors [`CONTRIBUTING.md`](https://github.com/BARON-sudo/cartogen-ai-qgis-plugin/blob/main/CONTRIBUTING.md) from the repository and is regenerated on every merge to `main`. To correct it, edit that file; changes made here are overwritten.
 
 This is a short document about *how* this codebase is written, not a generic PR-process guide. It
 exists because `docs/archive/ENGINEERING_PRODUCT_UX_REVIEW_2026-08-20.md` §4 named two habits as this
