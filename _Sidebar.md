@@ -5,6 +5,7 @@
 - [Install](Install)
 - [Quick start](Quick-start)
 - [User guide](User-guide)
+- [Worked examples](Worked-examples)
 - [Troubleshooting](Troubleshooting)
 
 **How it works**
